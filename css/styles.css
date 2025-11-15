@@ -425,8 +425,14 @@ body {
     }
     
     /* Game Over Modal optimizations */
+    .modal-content,
     .modal-card {
-        margin: 0 1rem;
+        margin: 1rem !important;
+        max-width: calc(100vw - 2rem) !important;
+    }
+    
+    .modal-card-body {
+        padding: 1.5rem 1rem !important;
     }
     
     .modal-card-head .modal-card-title {
