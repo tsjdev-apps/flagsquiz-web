@@ -13,6 +13,10 @@ let startScreen, quizScreen, startButton;
 let scoreDisplay, timerDisplay, flagImage;
 let answerButtons;
 
+// Audio elements
+let correctSound;
+let wrongSound;
+
 // Modal functionality
 document.addEventListener('DOMContentLoaded', async () => {
     // Initialize DOM elements
@@ -23,6 +27,10 @@ document.addEventListener('DOMContentLoaded', async () => {
     timerDisplay = document.getElementById('timerDisplay');
     flagImage = document.getElementById('flagImage');
     answerButtons = document.querySelectorAll('.answer-button');
+
+    // Initialize audio
+    correctSound = new Audio('assets/audio/answercorrect.mp3');
+    wrongSound = new Audio('assets/audio/answerwrong.mp3');
 
     // Load countries data
     await loadCountries();
@@ -153,9 +161,17 @@ function handleAnswer(button) {
         button.classList.add('is-success');
         score += 5;
         scoreDisplay.textContent = score;
+        
+        // Play correct sound
+        correctSound.currentTime = 0;
+        correctSound.play().catch(err => console.log('Audio play failed:', err));
     } else {
         // Wrong answer
         button.classList.add('is-danger');
+        
+        // Play wrong sound
+        wrongSound.currentTime = 0;
+        wrongSound.play().catch(err => console.log('Audio play failed:', err));
         
         // Highlight correct answer
         answerButtons.forEach(btn => {
@@ -194,6 +210,10 @@ function handleTimeout() {
     if (isAnswered) return;
 
     isAnswered = true;
+
+    // Play wrong sound for timeout
+    wrongSound.currentTime = 0;
+    wrongSound.play().catch(err => console.log('Audio play failed:', err));
 
     // Highlight correct answer
     answerButtons.forEach(btn => {
