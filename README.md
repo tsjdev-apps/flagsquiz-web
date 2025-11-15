@@ -1,2 +1,148 @@
-# flagsquiz-web
-Simple web application to play a simple Flag Quiz.
+# 🏴 Flags Quiz Web
+
+A simple, interactive web application to test your knowledge about the flags of the world. Built with HTML, JavaScript, and Bulma CSS framework.
+
+![Flags Quiz](https://img.shields.io/badge/Status-Active-success)
+![License](https://img.shields.io/badge/License-MIT-blue)
+
+## 🎮 Features
+
+### Core Gameplay
+
+- **Flag Recognition**: Identify countries by their flags
+- **Multiple Choice**: 4 answer options per question
+- **Timed Challenges**: 10 seconds to answer each question
+- **Score Tracking**: Earn 5 points for each correct answer
+- **Game Over**: One wrong answer or timeout ends the game
+
+### User Experience
+
+- **🌐 Multi-language Support**: English and German
+  - Automatic browser language detection
+  - Persistent language preference (LocalStorage)
+  
+- **🔊 Sound Effects**:
+  - Correct answer sound
+  - Wrong answer sound
+  - Toggle sound on/off
+
+- **🎨 Modern UI**:
+  - Custom color palette (#308695, #D45769, #E69D45, #455054, #D4CFC9)
+  - Lottie animation on start screen
+  - Responsive design for mobile and desktop
+  - Smooth transitions and hover effects
+
+- **📱 Mobile Optimized**:
+  - Responsive layout
+  - Touch-friendly buttons
+  - Optimized font sizes
+  - No scrolling required
+
+### Technical Features
+
+- 248 countries with flags from [FlagCDN](https://flagcdn.com)
+- LocalStorage for language preferences
+- Real-time timer countdown
+- Game statistics (score, duration)
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- A modern web browser (Chrome, Firefox, Safari, Edge)
+- Python 3.x (for local development server) or any other HTTP server
+
+### Installation
+
+1. Clone the repository:
+```bash
+git clone https://github.com/tsjdev-apps/flagsquiz-web.git
+cd flagsquiz-web
+```
+
+2. Start a local web server:
+```bash
+cd src
+python -m http.server 8000
+```
+
+3. Open your browser and navigate to:
+```
+http://localhost:8000
+```
+
+## 📁 Project Structure
+
+```
+flagsquiz-web/
+├── src/
+│   ├── index.html              # Main HTML file
+│   ├── assets/
+│   │   ├── animations/
+│   │   │   └── quiz.json       # Lottie animation
+│   │   ├── audio/
+│   │   │   ├── answercorrect.mp3
+│   │   │   └── answerwrong.mp3
+│   │   └── data/
+│   │       └── countries.json  # Country data with codes
+│   ├── css/
+│   │   └── styles.css          # Custom styles
+│   └── js/
+│       └── app.js              # Main application logic
+├── LICENSE
+└── README.md
+```
+
+## 🎯 How to Play
+
+1. **Select Language**: Choose between English (EN) or German (DE)
+2. **Start Quiz**: Click the "Start Quiz" button
+3. **Answer Questions**:
+   - Look at the flag displayed
+   - Select the correct country name from 4 options
+   - You have 10 seconds per question
+4. **Scoring**:
+   - ✅ Correct answer: +5 points, continue to next question
+   - ❌ Wrong answer or timeout: Game Over
+5. **View Results**: See your final score and game duration
+
+## 🛠️ Technologies Used
+
+- **HTML5**: Structure and semantics
+- **CSS3**: Styling with custom properties
+- **JavaScript (ES6+)**: Game logic and interactivity
+- **[Bulma CSS](https://bulma.io/)**: CSS framework for responsive design
+- **[Font Awesome](https://fontawesome.com/)**: Icons
+- **[Lottie Player](https://lottiefiles.com/)**: Animated illustrations
+- **[FlagCDN](https://flagcdn.com/)**: Flag images
+
+## 🌍 Country Data
+
+The quiz includes 248 countries and territories with:
+
+- ISO 3166-1 alpha-2 country codes (lowercase)
+- English country names
+- German country names
+
+Data source: `src/assets/data/countries.json`
+
+## 🎨 Color Palette
+
+| Color | Hex Code | Usage |
+|-------|----------|-------|
+| Teal | `#308695` | Primary color (navbar, correct answers) |
+| Pink | `#D45769` | Wrong answers, game over |
+| Orange | `#E69D45` | Timer, accents |
+| Dark Slate | `#455054` | Footer, text |
+| Light Gray | `#D4CFC9` | Buttons, backgrounds |
+
+## 📝 License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+## 🙏 Acknowledgments
+
+- Flag images provided by [FlagCDN](https://flagcdn.com)
+- UI framework by [Bulma](https://bulma.io/)
+- Icons by [Font Awesome](https://fontawesome.com/)
+- Animation support by [Lottie](https://lottiefiles.com/)
