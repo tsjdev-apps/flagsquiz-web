@@ -2,13 +2,21 @@
 
 /* Custom Color Theme */
 :root {
-    --primary-color: #240e8b;
+    --color-dark-slate: #455054;
+    --color-teal: #308695;
+    --color-pink: #D45769;
+    --color-orange: #E69D45;
+    --color-light-gray: #D4CFC9;
+    --primary-color: #308695;
+    --secondary-color: #D45769;
+    --accent-color: #E69D45;
 }
 
 body {
     display: flex;
     flex-direction: column;
     min-height: 100vh;
+    background-color: #f8f8f8;
 }
 
 /* Main content should grow to push footer to bottom */
@@ -18,21 +26,23 @@ body {
 
 /* Override Bulma primary color */
 .navbar.is-primary {
-    background-color: var(--primary-color) !important;
+    background-color: var(--color-teal) !important;
 }
 
 .button.is-primary {
-    background-color: var(--primary-color) !important;
+    background-color: var(--color-teal) !important;
     border-color: transparent !important;
 }
 
 .button.is-primary:hover {
-    background-color: #1a0a66 !important;
+    background-color: #266e7a !important;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(48, 134, 149, 0.3);
 }
 
 /* Navbar styling */
 .navbar {
-    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 2px 4px rgba(69, 80, 84, 0.15);
 }
 
 .navbar-brand .title {
@@ -40,11 +50,31 @@ body {
     margin: 0;
 }
 
+.button.is-light {
+    background-color: white !important;
+    color: var(--color-teal) !important;
+    border: 2px solid white !important;
+}
+
+.button.is-light:hover {
+    background-color: var(--color-light-gray) !important;
+    color: var(--color-dark-slate) !important;
+}
+
 /* Footer styling */
 .footer {
     margin-top: auto;
     padding: 2rem 1.5rem;
-    background-color: #f5f5f5;
+    background-color: var(--color-dark-slate);
+    color: white;
+}
+
+.footer .content {
+    color: white;
+}
+
+.footer strong {
+    color: white;
 }
 
 /* Lottie Animation Container */
@@ -85,11 +115,15 @@ body {
     white-space: normal;
     padding: 1.2rem;
     margin-bottom: 0.75rem;
+    background-color: var(--color-light-gray);
+    border: 2px solid transparent;
+    color: var(--color-dark-slate);
 }
 
 .answer-button:hover:not(:disabled) {
     transform: translateX(5px);
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 4px 8px rgba(69, 80, 84, 0.2);
+    border-color: var(--color-teal);
 }
 
 .answer-button:disabled {
@@ -97,21 +131,34 @@ body {
 }
 
 .answer-button.is-success {
-    background-color: #48c774 !important;
+    background-color: var(--color-teal) !important;
     color: white !important;
-    border-color: #48c774 !important;
+    border-color: var(--color-teal) !important;
 }
 
 .answer-button.is-danger {
-    background-color: #f14668 !important;
+    background-color: var(--color-pink) !important;
     color: white !important;
-    border-color: #f14668 !important;
+    border-color: var(--color-pink) !important;
+}
+
+/* Score and Timer Boxes */
+.box.has-background-primary {
+    background-color: var(--color-teal) !important;
+}
+
+.box.has-background-info {
+    background-color: var(--color-orange) !important;
 }
 
 /* Modal content styling */
 .modal-card-head {
-    background-color: var(--primary-color) !important;
+    background-color: var(--color-teal) !important;
     border-bottom: none !important;
+}
+
+.modal-card-head.has-background-danger {
+    background-color: var(--color-pink) !important;
 }
 
 .modal-card-title {
@@ -127,12 +174,21 @@ body {
 }
 
 .modal-card-body .content h3 {
-    color: var(--primary-color);
+    color: var(--color-teal);
     margin-top: 1.5rem;
 }
 
 .modal-card-body .content h3:first-child {
     margin-top: 0;
+}
+
+/* Game Over Modal specific styling */
+#gameOverModal .box.has-background-primary {
+    background-color: var(--color-teal) !important;
+}
+
+#gameOverModal .box.has-background-info {
+    background-color: var(--color-orange) !important;
 }
 
 /* Responsive adjustments */
