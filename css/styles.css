@@ -118,12 +118,34 @@ body {
     background-color: var(--color-light-gray);
     border: 2px solid transparent;
     color: var(--color-dark-slate);
+    /* Remove touch highlighting on mobile */
+    -webkit-tap-highlight-color: transparent;
+    -webkit-touch-callout: none;
+    -webkit-user-select: none;
+    user-select: none;
+    /* Force remove focus/active states */
+    outline: none;
 }
 
-.answer-button:hover:not(:disabled) {
+.answer-button:hover:not(:disabled):not(.is-success):not(.is-danger) {
     transform: translateX(5px);
     box-shadow: 0 4px 8px rgba(69, 80, 84, 0.2);
     border-color: var(--color-teal);
+}
+
+.answer-button:focus,
+.answer-button:active,
+.answer-button:focus:not(:active) {
+    outline: none !important;
+    box-shadow: none !important;
+    /* Keep original colors on focus/active for non-answered buttons */
+}
+
+.answer-button:not(.is-success):not(.is-danger):focus,
+.answer-button:not(.is-success):not(.is-danger):active {
+    background-color: var(--color-light-gray) !important;
+    border-color: transparent !important;
+    color: var(--color-dark-slate) !important;
 }
 
 .answer-button:disabled {
@@ -381,6 +403,19 @@ body {
         font-size: 0.95rem !important;
         padding: 0.875rem !important;
         margin-bottom: 0.5rem !important;
+    }
+    
+    /* Touch-specific styles - prevents focus state after tap */
+    .answer-button:active {
+        background-color: var(--color-light-gray) !important;
+        border-color: transparent !important;
+    }
+    
+    /* Prevent hover effects on touch devices */
+    .answer-button:hover {
+        transform: none !important;
+        box-shadow: none !important;
+        border-color: transparent !important;
     }
     
     /* Footer optimizations */
