@@ -59,42 +59,45 @@ A simple, interactive web application to test your knowledge about the flags of 
 ### Installation
 
 1. Clone the repository:
+
 ```bash
 git clone https://github.com/tsjdev-apps/flagsquiz-web.git
 cd flagsquiz-web
 ```
 
-2. Start a local web server:
+1. Start a local web server:
+
 ```bash
-cd src
 python -m http.server 8000
 ```
 
-3. Open your browser and navigate to:
-```
+1. Open your browser and navigate to:
+
+```bash
 http://localhost:8000
 ```
 
 ## 📁 Project Structure
 
-```
+```text
 flagsquiz-web/
-├── src/
-│   ├── index.html              # Main HTML file
-│   ├── assets/
-│   │   ├── animations/
-│   │   │   └── quiz.json       # Lottie animation
-│   │   ├── audio/
-│   │   │   ├── answercorrect.mp3
-│   │   │   └── answerwrong.mp3
-│   │   └── data/
-│   │       └── countries.json  # Country data with codes
-│   ├── css/
-│   │   └── styles.css          # Custom styles
-│   └── js/
-│       └── app.js              # Main application logic
-├── LICENSE
-└── README.md
+├── assets/
+│   ├── animations/
+│   │   └── quiz.json           # Lottie animation
+│   ├── audio/
+│   │   ├── answercorrect.mp3   # Correct answer sound
+│   │   └── answerwrong.mp3     # Wrong answer sound
+│   └── data/
+│       └── countries.json      # Country data with codes
+├── css/
+│   └── styles.css              # Custom styles
+├── js/
+│   └── app.js                  # Main application logic
+├── .gitignore                  # Git ignore file
+├── favicon.ico                 # Website favicon
+├── index.html                  # Main HTML file
+├── LICENSE                     # MIT License
+└── README.md                   # Project documentation
 ```
 
 ## 🎯 How to Play
@@ -128,7 +131,7 @@ The quiz includes 248 countries and territories with:
 - English country names
 - German country names
 
-Data source: `src/assets/data/countries.json`
+Data source: `assets/data/countries.json`
 
 ## 🎨 Color Palette
 
