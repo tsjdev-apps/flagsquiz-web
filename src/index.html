@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flags Quiz</title>
+    
+    <!-- Bulma CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <nav class="navbar is-primary" role="navigation" aria-label="main navigation">
+        <div class="container">
+            <div class="navbar-brand">
+                <h1 class="navbar-item title is-4 has-text-white mb-0">
+                    <i class="fas fa-flag mr-2"></i>
+                    Flags Quiz
+                </h1>
+            </div>
+            <div class="navbar-menu">
+                <div class="navbar-end">
+                    <div class="navbar-item">
+                        <button class="button is-light" id="infoButton">
+                            <span class="icon">
+                                <i class="fas fa-info-circle"></i>
+                            </span>
+                            <span>Info</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <section class="section">
+        <div class="container">
+            <div class="box has-text-centered">
+                <h2 class="title is-3">Welcome to the Flags Quiz!</h2>
+                <p class="subtitle">The quiz will appear here soon...</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Info Modal -->
+    <div class="modal" id="infoModal">
+        <div class="modal-background"></div>
+        <div class="modal-card">
+            <header class="modal-card-head">
+                <p class="modal-card-title">
+                    <i class="fas fa-info-circle mr-2"></i>
+                    Information & Imprint
+                </p>
+                <button class="delete" aria-label="close" id="closeModalButton"></button>
+            </header>
+            <section class="modal-card-body">
+                <div class="content">
+                    <h3>About this App</h3>
+                    <p>
+                        Welcome to the Flags Quiz! Test your knowledge about the flags of the world.
+                    </p>
+                    
+                    <h3>Imprint</h3>
+                    <p>
+                        <strong>Responsible:</strong><br>
+                        Thomas Sebastian Jensen
+                    </p>
+                    
+                    <h3>Additional Information</h3>
+                    <p>
+                        This application was created with HTML, JavaScript and Bulma CSS.
+                    </p>
+                </div>
+            </section>
+            <footer class="modal-card-foot">
+                <button class="button is-primary" id="closeModalFooterButton">Close</button>
+            </footer>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer mt-6">
+        <div class="content has-text-centered">
+            <p>
+                <strong>&copy; 2025 by Thomas Sebastian Jensen</strong>
+            </p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,86 @@
+/* Custom Styles for Flags Quiz */
+
+/* Custom Color Theme */
+:root {
+    --primary-color: #240e8b;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Main content should grow to push footer to bottom */
+.section {
+    flex: 1;
+}
+
+/* Override Bulma primary color */
+.navbar.is-primary {
+    background-color: var(--primary-color) !important;
+}
+
+.button.is-primary {
+    background-color: var(--primary-color) !important;
+    border-color: transparent !important;
+}
+
+.button.is-primary:hover {
+    background-color: #1a0a66 !important;
+}
+
+/* Navbar styling */
+.navbar {
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-brand .title {
+    padding: 0;
+    margin: 0;
+}
+
+/* Footer styling */
+.footer {
+    margin-top: auto;
+    padding: 2rem 1.5rem;
+    background-color: #f5f5f5;
+}
+
+/* Modal content styling */
+.modal-card-head {
+    background-color: var(--primary-color) !important;
+    border-bottom: none !important;
+}
+
+.modal-card-title {
+    color: white !important;
+}
+
+.modal-card-head .delete {
+    background-color: rgba(255, 255, 255, 0.3);
+}
+
+.modal-card-head .delete:hover {
+    background-color: rgba(255, 255, 255, 0.5);
+}
+
+.modal-card-body .content h3 {
+    color: var(--primary-color);
+    margin-top: 1.5rem;
+}
+
+.modal-card-body .content h3:first-child {
+    margin-top: 0;
+}
+
+/* Responsive adjustments */
+@media screen and (max-width: 768px) {
+    .navbar-brand .title {
+        font-size: 1.2rem !important;
+    }
+    
+    .navbar-item {
+        padding: 0.5rem 0.75rem;
+    }
+}
