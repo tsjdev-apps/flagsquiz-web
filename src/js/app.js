@@ -8,12 +8,14 @@ let timer = null;
 let timeLeft = 10;
 let isAnswered = false;
 let gameStartTime = null;
+let isSoundEnabled = true;
 
 // DOM elements
 let startScreen, quizScreen, startButton;
 let scoreDisplay, timerDisplay, flagImage;
 let answerButtons;
 let gameOverModal, gameOverButton, finalScoreDisplay, gameDurationDisplay;
+let soundToggleButton;
 
 // Audio elements
 let correctSound;
@@ -33,6 +35,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     gameOverButton = document.getElementById('gameOverButton');
     finalScoreDisplay = document.getElementById('finalScore');
     gameDurationDisplay = document.getElementById('gameDuration');
+    soundToggleButton = document.getElementById('soundToggle');
 
     // Initialize audio
     correctSound = new Audio('assets/audio/answercorrect.mp3');
@@ -52,9 +55,36 @@ document.addEventListener('DOMContentLoaded', async () => {
     // Game Over button event
     gameOverButton.addEventListener('click', resetGame);
 
+    // Sound toggle button event
+    soundToggleButton.addEventListener('click', toggleSound);
+
     // Modal functionality
     setupModal();
 });
+
+// Toggle sound on/off
+function toggleSound() {
+    isSoundEnabled = !isSoundEnabled;
+    
+    const icon = soundToggleButton.querySelector('i');
+    if (isSoundEnabled) {
+        icon.classList.remove('fa-volume-mute');
+        icon.classList.add('fa-volume-up');
+        soundToggleButton.title = 'Disable Sound';
+    } else {
+        icon.classList.remove('fa-volume-up');
+        icon.classList.add('fa-volume-mute');
+        soundToggleButton.title = 'Enable Sound';
+    }
+}
+
+// Play sound (only if enabled)
+function playSound(sound) {
+    if (isSoundEnabled) {
+        sound.currentTime = 0;
+        sound.play().catch(err => console.log('Audio play failed:', err));
+    }
+}
 
 // Setup modal
 function setupModal() {
@@ -173,8 +203,7 @@ function handleAnswer(button) {
         scoreDisplay.textContent = score;
         
         // Play correct sound
-        correctSound.currentTime = 0;
-        correctSound.play().catch(err => console.log('Audio play failed:', err));
+        playSound(correctSound);
 
         // Disable all buttons
         answerButtons.forEach(btn => btn.disabled = true);
@@ -188,8 +217,7 @@ function handleAnswer(button) {
         button.classList.add('is-danger');
         
         // Play wrong sound
-        wrongSound.currentTime = 0;
-        wrongSound.play().catch(err => console.log('Audio play failed:', err));
+        playSound(wrongSound);
         
         // Highlight correct answer
         answerButtons.forEach(btn => {
@@ -228,8 +256,7 @@ function handleTimeout() {
     isAnswered = true;
 
     // Play wrong sound for timeout
-    wrongSound.currentTime = 0;
-    wrongSound.play().catch(err => console.log('Audio play failed:', err));
+    playSound(wrongSound);
 
     // Highlight correct answer
     answerButtons.forEach(btn => {
