@@ -7,11 +7,13 @@ let score = 0;
 let timer = null;
 let timeLeft = 10;
 let isAnswered = false;
+let gameStartTime = null;
 
 // DOM elements
 let startScreen, quizScreen, startButton;
 let scoreDisplay, timerDisplay, flagImage;
 let answerButtons;
+let gameOverModal, gameOverButton, finalScoreDisplay, gameDurationDisplay;
 
 // Audio elements
 let correctSound;
@@ -27,6 +29,10 @@ document.addEventListener('DOMContentLoaded', async () => {
     timerDisplay = document.getElementById('timerDisplay');
     flagImage = document.getElementById('flagImage');
     answerButtons = document.querySelectorAll('.answer-button');
+    gameOverModal = document.getElementById('gameOverModal');
+    gameOverButton = document.getElementById('gameOverButton');
+    finalScoreDisplay = document.getElementById('finalScore');
+    gameDurationDisplay = document.getElementById('gameDuration');
 
     // Initialize audio
     correctSound = new Audio('assets/audio/answercorrect.mp3');
@@ -42,6 +48,9 @@ document.addEventListener('DOMContentLoaded', async () => {
     answerButtons.forEach(button => {
         button.addEventListener('click', () => handleAnswer(button));
     });
+
+    // Game Over button event
+    gameOverButton.addEventListener('click', resetGame);
 
     // Modal functionality
     setupModal();
@@ -86,6 +95,7 @@ async function loadCountries() {
 function startQuiz() {
     score = 0;
     scoreDisplay.textContent = score;
+    gameStartTime = Date.now();
     
     // Hide start screen, show quiz screen
     startScreen.classList.add('is-hidden');
@@ -165,8 +175,16 @@ function handleAnswer(button) {
         // Play correct sound
         correctSound.currentTime = 0;
         correctSound.play().catch(err => console.log('Audio play failed:', err));
+
+        // Disable all buttons
+        answerButtons.forEach(btn => btn.disabled = true);
+
+        // Load next question after 3 seconds
+        setTimeout(() => {
+            loadQuestion();
+        }, 3000);
     } else {
-        // Wrong answer
+        // Wrong answer - Game Over
         button.classList.add('is-danger');
         
         // Play wrong sound
@@ -178,16 +196,14 @@ function handleAnswer(button) {
             if (btn.dataset.code === correctCode) {
                 btn.classList.add('is-success');
             }
+            btn.disabled = true;
         });
+
+        // Show game over after 2 seconds
+        setTimeout(() => {
+            showGameOver();
+        }, 2000);
     }
-
-    // Disable all buttons
-    answerButtons.forEach(btn => btn.disabled = true);
-
-    // Load next question after 3 seconds
-    setTimeout(() => {
-        loadQuestion();
-    }, 3000);
 }
 
 // Start countdown timer
@@ -223,10 +239,47 @@ function handleTimeout() {
         btn.disabled = true;
     });
 
-    // Load next question after 3 seconds
+    // Show game over after 2 seconds
     setTimeout(() => {
-        loadQuestion();
-    }, 3000);
+        showGameOver();
+    }, 2000);
+}
+
+// Show game over modal
+function showGameOver() {
+    // Calculate game duration
+    const duration = Math.floor((Date.now() - gameStartTime) / 1000);
+    const minutes = Math.floor(duration / 60);
+    const seconds = duration % 60;
+    const durationText = `${minutes}:${seconds.toString().padStart(2, '0')}`;
+
+    // Update modal content
+    finalScoreDisplay.textContent = score;
+    gameDurationDisplay.textContent = durationText;
+
+    // Show modal
+    gameOverModal.classList.add('is-active');
+}
+
+// Reset game
+function resetGame() {
+    // Hide game over modal
+    gameOverModal.classList.remove('is-active');
+
+    // Hide quiz screen, show start screen
+    quizScreen.classList.add('is-hidden');
+    startScreen.classList.remove('is-hidden');
+
+    // Clear timer if running
+    if (timer) {
+        clearInterval(timer);
+        timer = null;
+    }
+
+    // Reset game state
+    score = 0;
+    gameStartTime = null;
+    isAnswered = false;
 }
 
 // Shuffle array (Fisher-Yates algorithm)
