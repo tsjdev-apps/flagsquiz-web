@@ -42,9 +42,61 @@
     <!-- Main Content -->
     <section class="section">
         <div class="container">
-            <div class="box has-text-centered">
+            <!-- Start Screen -->
+            <div id="startScreen" class="box has-text-centered">
                 <h2 class="title is-3">Welcome to the Flags Quiz!</h2>
-                <p class="subtitle">The quiz will appear here soon...</p>
+                <p class="subtitle">Test your knowledge about the flags of the world.</p>
+                <button class="button is-primary is-large" id="startButton">
+                    <span class="icon">
+                        <i class="fas fa-play"></i>
+                    </span>
+                    <span>Start Quiz</span>
+                </button>
+            </div>
+
+            <!-- Quiz Screen -->
+            <div id="quizScreen" class="is-hidden">
+                <!-- Score and Timer -->
+                <div class="columns is-mobile mb-4">
+                    <div class="column">
+                        <div class="box has-background-primary has-text-white has-text-centered">
+                            <p class="heading">Score</p>
+                            <p class="title has-text-white" id="scoreDisplay">0</p>
+                        </div>
+                    </div>
+                    <div class="column">
+                        <div class="box has-background-info has-text-white has-text-centered">
+                            <p class="heading">Time</p>
+                            <p class="title has-text-white" id="timerDisplay">10</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Flag Display -->
+                <div class="box has-text-centered">
+                    <h3 class="title is-4 mb-4">Which country does this flag belong to?</h3>
+                    <figure class="image is-inline-block" style="max-width: 256px;">
+                        <img id="flagImage" src="" alt="Flag" class="has-shadow">
+                    </figure>
+                </div>
+
+                <!-- Answer Options -->
+                <div class="box">
+                    <div class="buttons are-large is-flex-direction-column">
+                        <button class="button is-fullwidth answer-button" data-index="0">
+                            <span class="answer-text"></span>
+                        </button>
+                        <button class="button is-fullwidth answer-button" data-index="1">
+                            <span class="answer-text"></span>
+                        </button>
+                        <button class="button is-fullwidth answer-button" data-index="2">
+                            <span class="answer-text"></span>
+                        </button>
+                        <button class="button is-fullwidth answer-button" data-index="3">
+                            <span class="answer-text"></span>
+                        </button>
+                    </div>
+                </div>
             </div>
         </div>
     </section>

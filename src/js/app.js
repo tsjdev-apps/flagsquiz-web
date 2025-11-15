@@ -1,34 +1,219 @@
 // Flags Quiz - Main JavaScript
 
+// Game state
+let countries = [];
+let currentQuestion = null;
+let score = 0;
+let timer = null;
+let timeLeft = 10;
+let isAnswered = false;
+
+// DOM elements
+let startScreen, quizScreen, startButton;
+let scoreDisplay, timerDisplay, flagImage;
+let answerButtons;
+
 // Modal functionality
-document.addEventListener('DOMContentLoaded', () => {
-    // Get modal elements
+document.addEventListener('DOMContentLoaded', async () => {
+    // Initialize DOM elements
+    startScreen = document.getElementById('startScreen');
+    quizScreen = document.getElementById('quizScreen');
+    startButton = document.getElementById('startButton');
+    scoreDisplay = document.getElementById('scoreDisplay');
+    timerDisplay = document.getElementById('timerDisplay');
+    flagImage = document.getElementById('flagImage');
+    answerButtons = document.querySelectorAll('.answer-button');
+
+    // Load countries data
+    await loadCountries();
+
+    // Start button event
+    startButton.addEventListener('click', startQuiz);
+
+    // Answer button events
+    answerButtons.forEach(button => {
+        button.addEventListener('click', () => handleAnswer(button));
+    });
+
+    // Modal functionality
+    setupModal();
+});
+
+// Setup modal
+function setupModal() {
     const infoModal = document.getElementById('infoModal');
     const infoButton = document.getElementById('infoButton');
     const closeModalButton = document.getElementById('closeModalButton');
     const closeModalFooterButton = document.getElementById('closeModalFooterButton');
     const modalBackground = infoModal.querySelector('.modal-background');
 
-    // Function to open modal
-    const openModal = () => {
-        infoModal.classList.add('is-active');
-    };
+    const openModal = () => infoModal.classList.add('is-active');
+    const closeModal = () => infoModal.classList.remove('is-active');
 
-    // Function to close modal
-    const closeModal = () => {
-        infoModal.classList.remove('is-active');
-    };
-
-    // Event listeners
     infoButton.addEventListener('click', openModal);
     closeModalButton.addEventListener('click', closeModal);
     closeModalFooterButton.addEventListener('click', closeModal);
     modalBackground.addEventListener('click', closeModal);
 
-    // Close modal on ESC key
     document.addEventListener('keydown', (event) => {
         if (event.key === 'Escape' && infoModal.classList.contains('is-active')) {
             closeModal();
         }
     });
-});
+}
+
+// Load countries from JSON
+async function loadCountries() {
+    try {
+        const response = await fetch('assets/data/countries.json');
+        countries = await response.json();
+        console.log(`Loaded ${countries.length} countries`);
+    } catch (error) {
+        console.error('Error loading countries:', error);
+        alert('Failed to load countries data. Please refresh the page.');
+    }
+}
+
+// Start the quiz
+function startQuiz() {
+    score = 0;
+    scoreDisplay.textContent = score;
+    
+    // Hide start screen, show quiz screen
+    startScreen.classList.add('is-hidden');
+    quizScreen.classList.remove('is-hidden');
+    
+    // Load first question
+    loadQuestion();
+}
+
+// Load a new question
+function loadQuestion() {
+    if (countries.length === 0) {
+        alert('No countries loaded!');
+        return;
+    }
+
+    isAnswered = false;
+    timeLeft = 10;
+    timerDisplay.textContent = timeLeft;
+
+    // Select random correct answer
+    const correctCountry = countries[Math.floor(Math.random() * countries.length)];
+    
+    // Select 3 random wrong answers
+    const wrongAnswers = [];
+    while (wrongAnswers.length < 3) {
+        const randomCountry = countries[Math.floor(Math.random() * countries.length)];
+        if (randomCountry.code !== correctCountry.code && 
+            !wrongAnswers.find(c => c.code === randomCountry.code)) {
+            wrongAnswers.push(randomCountry);
+        }
+    }
+
+    // Combine and shuffle answers
+    const allAnswers = [correctCountry, ...wrongAnswers];
+    shuffleArray(allAnswers);
+
+    // Store current question
+    currentQuestion = {
+        correctCountry: correctCountry,
+        answers: allAnswers
+    };
+
+    // Display flag
+    flagImage.src = `https://flagcdn.com/256x192/${correctCountry.code}.png`;
+    flagImage.alt = `Flag of ${correctCountry.countryEN}`;
+
+    // Display answer options
+    answerButtons.forEach((button, index) => {
+        button.classList.remove('is-success', 'is-danger');
+        button.disabled = false;
+        button.querySelector('.answer-text').textContent = allAnswers[index].countryEN;
+        button.dataset.code = allAnswers[index].code;
+    });
+
+    // Start timer
+    startTimer();
+}
+
+// Handle answer selection
+function handleAnswer(button) {
+    if (isAnswered) return;
+
+    isAnswered = true;
+    clearInterval(timer);
+
+    const selectedCode = button.dataset.code;
+    const correctCode = currentQuestion.correctCountry.code;
+    const isCorrect = selectedCode === correctCode;
+
+    if (isCorrect) {
+        // Correct answer
+        button.classList.add('is-success');
+        score += 5;
+        scoreDisplay.textContent = score;
+    } else {
+        // Wrong answer
+        button.classList.add('is-danger');
+        
+        // Highlight correct answer
+        answerButtons.forEach(btn => {
+            if (btn.dataset.code === correctCode) {
+                btn.classList.add('is-success');
+            }
+        });
+    }
+
+    // Disable all buttons
+    answerButtons.forEach(btn => btn.disabled = true);
+
+    // Load next question after 3 seconds
+    setTimeout(() => {
+        loadQuestion();
+    }, 3000);
+}
+
+// Start countdown timer
+function startTimer() {
+    timerDisplay.textContent = timeLeft;
+    
+    timer = setInterval(() => {
+        timeLeft--;
+        timerDisplay.textContent = timeLeft;
+
+        if (timeLeft <= 0) {
+            clearInterval(timer);
+            handleTimeout();
+        }
+    }, 1000);
+}
+
+// Handle timeout
+function handleTimeout() {
+    if (isAnswered) return;
+
+    isAnswered = true;
+
+    // Highlight correct answer
+    answerButtons.forEach(btn => {
+        if (btn.dataset.code === currentQuestion.correctCountry.code) {
+            btn.classList.add('is-success');
+        }
+        btn.disabled = true;
+    });
+
+    // Load next question after 3 seconds
+    setTimeout(() => {
+        loadQuestion();
+    }, 3000);
+}
+
+// Shuffle array (Fisher-Yates algorithm)
+function shuffleArray(array) {
+    for (let i = array.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [array[i], array[j]] = [array[j], array[i]];
+    }
+    return array;
+}
