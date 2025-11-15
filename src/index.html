@@ -29,6 +29,28 @@
             </div>
             <div class="navbar-menu">
                 <div class="navbar-end">
+                    <div class="navbar-item has-dropdown is-hoverable" id="languageSelectorContainer">
+                        <a class="navbar-link is-arrowless button is-light">
+                            <span class="icon">
+                                <i class="fas fa-globe"></i>
+                            </span>
+                            <span id="currentLanguage">EN</span>
+                        </a>
+                        <div class="navbar-dropdown is-right">
+                            <a class="navbar-item language-option" data-lang="en">
+                                <span class="icon">
+                                    <i class="fas fa-check has-text-success is-hidden" id="check-en"></i>
+                                </span>
+                                <span>English</span>
+                            </a>
+                            <a class="navbar-item language-option" data-lang="de">
+                                <span class="icon">
+                                    <i class="fas fa-check has-text-success is-hidden" id="check-de"></i>
+                                </span>
+                                <span>Deutsch</span>
+                            </a>
+                        </div>
+                    </div>
                     <div class="navbar-item">
                         <button class="button is-light" id="soundToggle" title="Toggle Sound">
                             <span class="icon">
@@ -53,8 +75,8 @@
         <div class="container">
             <!-- Start Screen -->
             <div id="startScreen" class="box has-text-centered">
-                <h2 class="title is-3">Welcome to the Flags Quiz!</h2>
-                <p class="subtitle">Test your knowledge about the flags of the world.</p>
+                <h2 class="title is-3" data-i18n="welcome">Welcome to the Flags Quiz!</h2>
+                <p class="subtitle" data-i18n="subtitle">Test your knowledge about the flags of the world.</p>
                 
                 <!-- Lottie Animation -->
                 <div class="lottie-container">
@@ -72,7 +94,7 @@
                     <span class="icon">
                         <i class="fas fa-play"></i>
                     </span>
-                    <span>Start Quiz</span>
+                    <span data-i18n="startButton">Start Quiz</span>
                 </button>
             </div>
 
@@ -82,13 +104,13 @@
                 <div class="columns is-mobile mb-4">
                     <div class="column">
                         <div class="box has-background-primary has-text-white has-text-centered">
-                            <p class="heading">Score</p>
+                            <p class="heading" data-i18n="score">Score</p>
                             <p class="title has-text-white" id="scoreDisplay">0</p>
                         </div>
                     </div>
                     <div class="column">
                         <div class="box has-background-info has-text-white has-text-centered">
-                            <p class="heading">Time</p>
+                            <p class="heading" data-i18n="time">Time</p>
                             <p class="title has-text-white" id="timerDisplay">10</p>
                         </div>
                     </div>
@@ -96,7 +118,7 @@
 
                 <!-- Flag Display -->
                 <div class="box has-text-centered">
-                    <h3 class="title is-4 mb-4">Which country does this flag belong to?</h3>
+                    <h3 class="title is-4 mb-4" data-i18n="question">Which country does this flag belong to?</h3>
                     <figure class="image is-inline-block" style="max-width: 256px;">
                         <img id="flagImage" src="" alt="Flag" class="has-shadow">
                     </figure>
@@ -130,27 +152,27 @@
             <header class="modal-card-head has-background-danger">
                 <p class="modal-card-title has-text-white">
                     <i class="fas fa-times-circle mr-2"></i>
-                    Game Over
+                    <span data-i18n="gameOver">Game Over</span>
                 </p>
             </header>
             <section class="modal-card-body">
                 <div class="content has-text-centered">
-                    <h3 class="title is-3">Final Score</h3>
+                    <h3 class="title is-3" data-i18n="finalScore">Final Score</h3>
                     <div class="columns is-mobile">
                         <div class="column">
                             <div class="box has-background-primary">
-                                <p class="heading has-text-white">Points</p>
+                                <p class="heading has-text-white" data-i18n="points">Points</p>
                                 <p class="title is-2 has-text-white" id="finalScore">0</p>
                             </div>
                         </div>
                         <div class="column">
                             <div class="box has-background-info">
-                                <p class="heading has-text-white">Duration</p>
+                                <p class="heading has-text-white" data-i18n="duration">Duration</p>
                                 <p class="title is-2 has-text-white" id="gameDuration">0:00</p>
                             </div>
                         </div>
                     </div>
-                    <p class="subtitle mt-4">Better luck next time!</p>
+                    <p class="subtitle mt-4" data-i18n="betterLuck">Better luck next time!</p>
                 </div>
             </section>
             <footer class="modal-card-foot" style="justify-content: center;">
@@ -158,7 +180,7 @@
                     <span class="icon">
                         <i class="fas fa-redo"></i>
                     </span>
-                    <span>Try Again</span>
+                    <span data-i18n="tryAgain">Try Again</span>
                 </button>
             </footer>
         </div>

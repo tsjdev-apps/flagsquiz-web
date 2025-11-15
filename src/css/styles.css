@@ -191,6 +191,58 @@ body {
     background-color: var(--color-orange) !important;
 }
 
+/* Language Selector Dropdown */
+#languageSelectorContainer {
+    display: flex;
+    align-items: center;
+}
+
+#languageSelectorContainer .navbar-link {
+    padding: calc(0.5em - 2px) 0.75rem;
+    background-color: white !important;
+    color: var(--color-teal) !important;
+    border: 2px solid white !important;
+    border-radius: 4px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+#languageSelectorContainer .navbar-link .icon {
+    margin: 0;
+}
+
+#languageSelectorContainer .navbar-link span:not(.icon) {
+    font-size: 1rem;
+}
+
+#languageSelectorContainer .navbar-link:hover {
+    background-color: var(--color-light-gray) !important;
+    color: var(--color-dark-slate) !important;
+}
+
+#languageSelectorContainer .navbar-dropdown {
+    min-width: 150px;
+    border: 2px solid var(--color-light-gray);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+.language-option {
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.language-option:hover {
+    background-color: var(--color-light-gray) !important;
+}
+
+.language-option .icon {
+    width: 1.5rem;
+}
+
 /* Responsive adjustments */
 @media screen and (max-width: 768px) {
     .navbar-brand .title {

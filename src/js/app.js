@@ -9,6 +9,7 @@ let timeLeft = 10;
 let isAnswered = false;
 let gameStartTime = null;
 let isSoundEnabled = true;
+let currentLanguage = 'en';
 
 // DOM elements
 let startScreen, quizScreen, startButton;
@@ -16,10 +17,44 @@ let scoreDisplay, timerDisplay, flagImage;
 let answerButtons;
 let gameOverModal, gameOverButton, finalScoreDisplay, gameDurationDisplay;
 let soundToggleButton;
+let languageButtons;
+let languageSelectorContainer;
 
 // Audio elements
 let correctSound;
 let wrongSound;
+
+// Translations
+const translations = {
+    en: {
+        welcome: "Welcome to the Flags Quiz!",
+        subtitle: "Test your knowledge about the flags of the world.",
+        startButton: "Start Quiz",
+        question: "Which country does this flag belong to?",
+        score: "Score",
+        time: "Time",
+        gameOver: "Game Over",
+        finalScore: "Final Score",
+        points: "Points",
+        duration: "Duration",
+        betterLuck: "Better luck next time!",
+        tryAgain: "Try Again"
+    },
+    de: {
+        welcome: "Willkommen zum Flaggen-Quiz!",
+        subtitle: "Teste dein Wissen über die Flaggen der Welt.",
+        startButton: "Quiz starten",
+        question: "Zu welchem Land gehört diese Flagge?",
+        score: "Punkte",
+        time: "Zeit",
+        gameOver: "Spiel vorbei",
+        finalScore: "Endergebnis",
+        points: "Punkte",
+        duration: "Dauer",
+        betterLuck: "Viel Glück beim nächsten Mal!",
+        tryAgain: "Nochmal versuchen"
+    }
+};
 
 // Modal functionality
 document.addEventListener('DOMContentLoaded', async () => {
@@ -36,10 +71,15 @@ document.addEventListener('DOMContentLoaded', async () => {
     finalScoreDisplay = document.getElementById('finalScore');
     gameDurationDisplay = document.getElementById('gameDuration');
     soundToggleButton = document.getElementById('soundToggle');
+    languageButtons = document.querySelectorAll('.language-option');
+    languageSelectorContainer = document.getElementById('languageSelectorContainer');
 
     // Initialize audio
     correctSound = new Audio('assets/audio/answercorrect.mp3');
     wrongSound = new Audio('assets/audio/answerwrong.mp3');
+
+    // Detect browser language
+    detectBrowserLanguage();
 
     // Load countries data
     await loadCountries();
@@ -58,9 +98,63 @@ document.addEventListener('DOMContentLoaded', async () => {
     // Sound toggle button event
     soundToggleButton.addEventListener('click', toggleSound);
 
+    // Language selector events
+    languageButtons.forEach(button => {
+        button.addEventListener('click', () => changeLanguage(button.dataset.lang));
+    });
+
     // Modal functionality
     setupModal();
 });
+
+// Detect browser language
+function detectBrowserLanguage() {
+    // Check if language is saved in localStorage
+    const savedLanguage = localStorage.getItem('flagsquiz-language');
+    
+    if (savedLanguage && (savedLanguage === 'en' || savedLanguage === 'de')) {
+        currentLanguage = savedLanguage;
+    } else {
+        // Use browser language as default
+        const browserLang = navigator.language.toLowerCase();
+        if (browserLang.startsWith('de')) {
+            currentLanguage = 'de';
+        } else {
+            currentLanguage = 'en';
+        }
+        // Save the initial language
+        localStorage.setItem('flagsquiz-language', currentLanguage);
+    }
+    
+    updateLanguageUI();
+}
+
+// Change language
+function changeLanguage(lang) {
+    currentLanguage = lang;
+    // Save language preference to localStorage
+    localStorage.setItem('flagsquiz-language', lang);
+    updateLanguageUI();
+}
+
+// Update language in UI
+function updateLanguageUI() {
+    // Update dropdown display
+    const currentLangDisplay = document.getElementById('currentLanguage');
+    currentLangDisplay.textContent = currentLanguage.toUpperCase();
+
+    // Update checkmarks
+    document.getElementById('check-en').classList.toggle('is-hidden', currentLanguage !== 'en');
+    document.getElementById('check-de').classList.toggle('is-hidden', currentLanguage !== 'de');
+
+    // Update all text elements
+    document.querySelectorAll('[data-i18n]').forEach(element => {
+        const key = element.getAttribute('data-i18n');
+        if (translations[currentLanguage][key]) {
+            element.textContent = translations[currentLanguage][key];
+        }
+    });
+}
 
 // Toggle sound on/off
 function toggleSound() {
@@ -127,6 +221,9 @@ function startQuiz() {
     scoreDisplay.textContent = score;
     gameStartTime = Date.now();
     
+    // Hide language selector during quiz
+    languageSelectorContainer.classList.add('is-hidden');
+    
     // Hide start screen, show quiz screen
     startScreen.classList.add('is-hidden');
     quizScreen.classList.remove('is-hidden');
@@ -173,11 +270,12 @@ function loadQuestion() {
     flagImage.src = `https://flagcdn.com/256x192/${correctCountry.code}.png`;
     flagImage.alt = `Flag of ${correctCountry.countryEN}`;
 
-    // Display answer options
+    // Display answer options (use correct language)
     answerButtons.forEach((button, index) => {
         button.classList.remove('is-success', 'is-danger');
         button.disabled = false;
-        button.querySelector('.answer-text').textContent = allAnswers[index].countryEN;
+        const countryName = currentLanguage === 'de' ? allAnswers[index].countryDE : allAnswers[index].countryEN;
+        button.querySelector('.answer-text').textContent = countryName;
         button.dataset.code = allAnswers[index].code;
     });
 
@@ -296,6 +394,9 @@ function resetGame() {
     // Hide quiz screen, show start screen
     quizScreen.classList.add('is-hidden');
     startScreen.classList.remove('is-hidden');
+
+    // Show language selector again
+    languageSelectorContainer.classList.remove('is-hidden');
 
     // Clear timer if running
     if (timer) {
