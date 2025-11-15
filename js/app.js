@@ -272,8 +272,11 @@ function loadQuestion() {
 
     // Display answer options (use correct language)
     answerButtons.forEach((button, index) => {
-        button.classList.remove('is-success', 'is-danger');
+        button.classList.remove('is-success', 'is-danger', 'is-focused', 'is-hovered', 'is-active');
         button.disabled = false;
+        button.blur(); // Remove any lingering focus
+        button.style.outline = 'none';
+        button.style.boxShadow = 'none';
         const countryName = currentLanguage === 'de' ? allAnswers[index].countryDE : allAnswers[index].countryEN;
         button.querySelector('.answer-text').textContent = countryName;
         button.dataset.code = allAnswers[index].code;
@@ -286,6 +289,16 @@ function loadQuestion() {
 // Handle answer selection
 function handleAnswer(button) {
     if (isAnswered) return;
+
+    // Immediately remove focus to prevent "stuck" state on mobile
+    button.blur();
+    
+    // Force remove any focus-related classes
+    document.querySelectorAll('.answer-button').forEach(btn => {
+        btn.classList.remove('is-focused', 'is-hovered', 'is-active');
+        btn.style.outline = 'none';
+        btn.style.boxShadow = 'none';
+    });
 
     isAnswered = true;
     clearInterval(timer);
