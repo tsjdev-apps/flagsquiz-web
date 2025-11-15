@@ -13,6 +13,9 @@
     
     <!-- Custom CSS -->
     <link rel="stylesheet" href="css/styles.css">
+    
+    <!-- Lottie Player -->
+    <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
 </head>
 <body>
     <!-- Header -->
@@ -46,7 +49,20 @@
             <div id="startScreen" class="box has-text-centered">
                 <h2 class="title is-3">Welcome to the Flags Quiz!</h2>
                 <p class="subtitle">Test your knowledge about the flags of the world.</p>
-                <button class="button is-primary is-large" id="startButton">
+                
+                <!-- Lottie Animation -->
+                <div class="lottie-container">
+                    <lottie-player
+                        src="assets/animations/quiz.json"
+                        background="transparent"
+                        speed="1"
+                        style="width: 300px; height: 300px; margin: 0 auto;"
+                        loop
+                        autoplay>
+                    </lottie-player>
+                </div>
+                
+                <button class="button is-primary is-large mt-4" id="startButton">
                     <span class="icon">
                         <i class="fas fa-play"></i>
                     </span>

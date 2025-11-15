@@ -47,6 +47,14 @@ body {
     background-color: #f5f5f5;
 }
 
+/* Lottie Animation Container */
+.lottie-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 2rem 0;
+}
+
 /* Quiz Screen Styling */
 #quizScreen {
     animation: fadeIn 0.3s ease-in;
