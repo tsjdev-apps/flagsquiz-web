@@ -245,11 +245,173 @@ body {
 
 /* Responsive adjustments */
 @media screen and (max-width: 768px) {
+    /* Navbar optimizations */
+    .navbar {
+        padding: 0.5rem 0;
+    }
+    
     .navbar-brand .title {
-        font-size: 1.2rem !important;
+        font-size: 1rem !important;
+        padding: 0.5rem;
+    }
+    
+    .navbar-brand .title .fa-flag {
+        font-size: 0.9rem;
     }
     
     .navbar-item {
-        padding: 0.5rem 0.75rem;
+        padding: 0.25rem 0.5rem;
+    }
+    
+    .navbar-menu {
+        display: block !important;
+        background-color: transparent;
+        box-shadow: none;
+        padding: 0;
+    }
+    
+    .navbar-end {
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+    }
+    
+    .navbar-item.has-dropdown {
+        display: flex;
+        align-items: center;
+    }
+    
+    .navbar-item.has-dropdown .navbar-dropdown {
+        display: none;
+        position: absolute;
+        top: 100%;
+        right: 0;
+        background-color: white;
+        border-radius: 6px;
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+        min-width: 150px;
+        z-index: 30;
+    }
+    
+    .navbar-item.has-dropdown.is-active .navbar-dropdown,
+    .navbar-item.has-dropdown:hover .navbar-dropdown {
+        display: block;
+    }
+    
+    .navbar-end .button {
+        height: 2rem;
+        min-width: 2rem;
+        padding: 0.25rem;
+        font-size: 0.875rem;
+    }
+    
+    .navbar-end .button .icon {
+        font-size: 1rem;
+    }
+    
+    #languageSelectorContainer .navbar-link {
+        height: 2rem;
+        padding: 0.25rem 0.5rem;
+        font-size: 0.875rem;
+        gap: 0.25rem;
+    }
+    
+    #languageSelectorContainer .navbar-link .icon {
+        font-size: 0.875rem;
+    }
+    
+    #languageSelectorContainer .navbar-link span:not(.icon) {
+        font-size: 0.875rem;
+    }
+    
+    /* Start screen optimizations */
+    .section {
+        padding: 1rem 1rem;
+    }
+    
+    .box {
+        padding: 1.5rem;
+    }
+    
+    #startScreen .title {
+        font-size: 1.5rem !important;
+    }
+    
+    #startScreen .subtitle {
+        font-size: 1rem !important;
+    }
+    
+    .lottie-container lottie-player {
+        width: 200px !important;
+        height: 200px !important;
+    }
+    
+    #startButton {
+        font-size: 1rem !important;
+        padding: 0.75rem 1.5rem !important;
+    }
+    
+    /* Quiz screen optimizations */
+    #quizScreen .columns {
+        margin-bottom: 1rem !important;
+    }
+    
+    #quizScreen .box {
+        padding: 1rem;
+    }
+    
+    #quizScreen .title {
+        font-size: 1.25rem !important;
+        margin-bottom: 1rem !important;
+    }
+    
+    #scoreDisplay, #timerDisplay {
+        font-size: 1.75rem !important;
+    }
+    
+    .box .heading {
+        font-size: 0.75rem !important;
+    }
+    
+    #flagImage {
+        max-width: 180px;
+    }
+    
+    .answer-button {
+        font-size: 0.95rem !important;
+        padding: 0.875rem !important;
+        margin-bottom: 0.5rem !important;
+    }
+    
+    /* Footer optimizations */
+    .footer {
+        padding: 1.5rem 1rem;
+        font-size: 0.875rem;
+    }
+    
+    /* Game Over Modal optimizations */
+    .modal-card {
+        margin: 0 1rem;
+    }
+    
+    .modal-card-head .modal-card-title {
+        font-size: 1.25rem;
+    }
+    
+    #gameOverModal .title {
+        font-size: 1.5rem !important;
+    }
+    
+    #gameOverModal #finalScore,
+    #gameOverModal #gameDuration {
+        font-size: 1.5rem !important;
+    }
+    
+    #gameOverModal .subtitle {
+        font-size: 1rem !important;
+    }
+    
+    #gameOverButton {
+        font-size: 1rem !important;
     }
 }
