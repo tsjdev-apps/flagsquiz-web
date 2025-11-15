@@ -5,6 +5,10 @@ A simple, interactive web application to test your knowledge about the flags of 
 ![Flags Quiz](https://img.shields.io/badge/Status-Active-success)
 ![License](https://img.shields.io/badge/License-MIT-blue)
 
+## 🌐 Live Demo
+
+**Play the quiz now:** [https://tsjdev-apps.github.io/flagsquiz-web/](https://tsjdev-apps.github.io/flagsquiz-web/)
+
 ## 🎮 Features
 
 ### Core Gameplay
