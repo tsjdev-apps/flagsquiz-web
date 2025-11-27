@@ -2,6 +2,7 @@
 
 // Game state
 let countries = [];
+let availableCountries = []; // Pool of countries not yet used in current round
 let currentQuestion = null;
 let score = 0;
 let timer = null;
@@ -221,6 +222,9 @@ function startQuiz() {
     scoreDisplay.textContent = score;
     gameStartTime = Date.now();
     
+    // Reset available countries pool with all countries
+    availableCountries = [...countries];
+    
     // Hide language selector during quiz
     languageSelectorContainer.classList.add('is-hidden');
     
@@ -239,21 +243,34 @@ function loadQuestion() {
         return;
     }
 
+    // Check if there are enough countries left to create a question
+    if (availableCountries.length < 4) {
+        // Not enough countries left - end game
+        setTimeout(() => {
+            showGameOver();
+        }, 100);
+        return;
+    }
+
     isAnswered = false;
     timeLeft = 10;
     timerDisplay.textContent = timeLeft;
 
-    // Select random correct answer
-    const correctCountry = countries[Math.floor(Math.random() * countries.length)];
+    // Select random correct answer from available countries
+    const correctIndex = Math.floor(Math.random() * availableCountries.length);
+    const correctCountry = availableCountries[correctIndex];
     
-    // Select 3 random wrong answers
+    // Remove correct country from available pool
+    availableCountries.splice(correctIndex, 1);
+    
+    // Select 3 random wrong answers from available countries
     const wrongAnswers = [];
-    while (wrongAnswers.length < 3) {
-        const randomCountry = countries[Math.floor(Math.random() * countries.length)];
-        if (randomCountry.code !== correctCountry.code && 
-            !wrongAnswers.find(c => c.code === randomCountry.code)) {
-            wrongAnswers.push(randomCountry);
-        }
+    const tempAvailable = [...availableCountries];
+    
+    for (let i = 0; i < 3 && tempAvailable.length > 0; i++) {
+        const randomIndex = Math.floor(Math.random() * tempAvailable.length);
+        wrongAnswers.push(tempAvailable[randomIndex]);
+        tempAvailable.splice(randomIndex, 1);
     }
 
     // Combine and shuffle answers
