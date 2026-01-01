@@ -11,12 +11,15 @@ let isAnswered = false;
 let gameStartTime = null;
 let isSoundEnabled = true;
 let currentLanguage = 'en';
+let gameMode = 'flags'; // 'flags', 'textToCapital', 'flagToCapital', 'capitalToCountry'
 
 // DOM elements
-let startScreen, quizScreen, startButton;
-let scoreDisplay, timerDisplay, flagImage;
+let startScreen, quizScreen, startButton, startCapitalsButton;
+let scoreDisplay, timerDisplay, flagImage, flagImageContainer;
+let textQuestionContainer, textQuestion, questionText;
 let answerButtons;
 let gameOverModal, gameOverButton, finalScoreDisplay, gameDurationDisplay;
+let gameModeModal, gameModeButtons, cancelGameModeButton;
 let soundToggleButton;
 let languageButtons;
 let languageSelectorContainer;
@@ -28,10 +31,14 @@ let wrongSound;
 // Translations
 const translations = {
     en: {
-        welcome: "Welcome to the Flags Quiz!",
-        subtitle: "Test your knowledge about the flags of the world.",
-        startButton: "Start Quiz",
+        welcome: "Welcome to the Quiz!",
+        subtitle: "Test your knowledge about flags and capitals of the world.",
+        startButton: "Start Flags Quiz",
+        startCapitalsButton: "Start Capitals Quiz",
         question: "Which country does this flag belong to?",
+        questionTextToCapital: "What is the capital of this country?",
+        questionFlagToCapital: "What is the capital of this country?",
+        questionCapitalToCountry: "Which country has this capital?",
         score: "Score",
         time: "Time",
         gameOver: "Game Over",
@@ -39,13 +46,26 @@ const translations = {
         points: "Points",
         duration: "Duration",
         betterLuck: "Better luck next time!",
-        tryAgain: "Try Again"
+        tryAgain: "Try Again",
+        selectGameMode: "Select Game Mode",
+        gameModeDescription: "Choose how you want to learn capitals:",
+        mode1Title: "Country Name → Capital",
+        mode1Description: "See a country name, guess the capital",
+        mode2Title: "Flag → Capital",
+        mode2Description: "See a flag, guess the capital",
+        mode3Title: "Capital → Country",
+        mode3Description: "See a capital, guess the country",
+        cancel: "Cancel"
     },
     de: {
-        welcome: "Willkommen zum Flaggen-Quiz!",
-        subtitle: "Teste dein Wissen über die Flaggen der Welt.",
-        startButton: "Quiz starten",
+        welcome: "Willkommen zum Quiz!",
+        subtitle: "Teste dein Wissen über die Flaggen und Hauptstädte der Welt.",
+        startButton: "Flaggen-Quiz starten",
+        startCapitalsButton: "Hauptstädte-Quiz starten",
         question: "Zu welchem Land gehört diese Flagge?",
+        questionTextToCapital: "Was ist die Hauptstadt dieses Landes?",
+        questionFlagToCapital: "Was ist die Hauptstadt dieses Landes?",
+        questionCapitalToCountry: "Welches Land hat diese Hauptstadt?",
         score: "Punkte",
         time: "Zeit",
         gameOver: "Spiel vorbei",
@@ -53,7 +73,16 @@ const translations = {
         points: "Punkte",
         duration: "Dauer",
         betterLuck: "Viel Glück beim nächsten Mal!",
-        tryAgain: "Nochmal versuchen"
+        tryAgain: "Nochmal versuchen",
+        selectGameMode: "Spielmodus wählen",
+        gameModeDescription: "Wähle, wie du Hauptstädte lernen möchtest:",
+        mode1Title: "Ländername → Hauptstadt",
+        mode1Description: "Sieh einen Ländernamen, rate die Hauptstadt",
+        mode2Title: "Flagge → Hauptstadt",
+        mode2Description: "Sieh eine Flagge, rate die Hauptstadt",
+        mode3Title: "Hauptstadt → Land",
+        mode3Description: "Sieh eine Hauptstadt, rate das Land",
+        cancel: "Abbrechen"
     }
 };
 
@@ -63,14 +92,22 @@ document.addEventListener('DOMContentLoaded', async () => {
     startScreen = document.getElementById('startScreen');
     quizScreen = document.getElementById('quizScreen');
     startButton = document.getElementById('startButton');
+    startCapitalsButton = document.getElementById('startCapitalsButton');
     scoreDisplay = document.getElementById('scoreDisplay');
     timerDisplay = document.getElementById('timerDisplay');
     flagImage = document.getElementById('flagImage');
+    flagImageContainer = document.getElementById('flagImageContainer');
+    textQuestionContainer = document.getElementById('textQuestionContainer');
+    textQuestion = document.getElementById('textQuestion');
+    questionText = document.getElementById('questionText');
     answerButtons = document.querySelectorAll('.answer-button');
     gameOverModal = document.getElementById('gameOverModal');
     gameOverButton = document.getElementById('gameOverButton');
     finalScoreDisplay = document.getElementById('finalScore');
     gameDurationDisplay = document.getElementById('gameDuration');
+    gameModeModal = document.getElementById('gameModeModal');
+    gameModeButtons = document.querySelectorAll('.game-mode-button');
+    cancelGameModeButton = document.getElementById('cancelGameModeButton');
     soundToggleButton = document.getElementById('soundToggle');
     languageButtons = document.querySelectorAll('.language-option');
     languageSelectorContainer = document.getElementById('languageSelectorContainer');
@@ -85,8 +122,26 @@ document.addEventListener('DOMContentLoaded', async () => {
     // Load countries data
     await loadCountries();
 
-    // Start button event
-    startButton.addEventListener('click', startQuiz);
+    // Start button events
+    startButton.addEventListener('click', () => {
+        gameMode = 'flags';
+        startQuiz();
+    });
+    
+    startCapitalsButton.addEventListener('click', () => {
+        showGameModeModal();
+    });
+
+    // Game mode selection events
+    gameModeButtons.forEach(button => {
+        button.addEventListener('click', () => {
+            gameMode = button.dataset.mode;
+            hideGameModeModal();
+            startQuiz();
+        });
+    });
+    
+    cancelGameModeButton.addEventListener('click', hideGameModeModal);
 
     // Answer button events
     answerButtons.forEach(button => {
@@ -106,6 +161,7 @@ document.addEventListener('DOMContentLoaded', async () => {
 
     // Modal functionality
     setupModal();
+    setupGameModeModal();
 });
 
 // Detect browser language
@@ -204,6 +260,39 @@ function setupModal() {
     });
 }
 
+// Setup game mode modal
+function setupGameModeModal() {
+    if (!gameModeModal) {
+        console.error('Game mode modal not found!');
+        return;
+    }
+    
+    const modalBackground = gameModeModal.querySelector('.modal-background');
+    if (modalBackground) {
+        modalBackground.addEventListener('click', hideGameModeModal);
+    }
+    
+    document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape' && gameModeModal.classList.contains('is-active')) {
+            hideGameModeModal();
+        }
+    });
+}
+
+// Show game mode selection modal
+function showGameModeModal() {
+    if (!gameModeModal) {
+        console.error('Game mode modal not found!');
+        return;
+    }
+    gameModeModal.classList.add('is-active');
+}
+
+// Hide game mode selection modal
+function hideGameModeModal() {
+    gameModeModal.classList.remove('is-active');
+}
+
 // Load countries from JSON
 async function loadCountries() {
     try {
@@ -222,8 +311,14 @@ function startQuiz() {
     scoreDisplay.textContent = score;
     gameStartTime = Date.now();
     
-    // Reset available countries pool with all countries
-    availableCountries = [...countries];
+    // Reset available countries pool
+    if (gameMode === 'flags') {
+        // For flags quiz, use all countries
+        availableCountries = [...countries];
+    } else {
+        // For capitals quiz, only use countries with capitals
+        availableCountries = countries.filter(c => c.capitalEN && c.capitalDE);
+    }
     
     // Hide language selector during quiz
     languageSelectorContainer.classList.add('is-hidden');
@@ -263,7 +358,7 @@ function loadQuestion() {
     // Remove correct country from available pool
     availableCountries.splice(correctIndex, 1);
     
-    // Select 3 random wrong answers from available countries
+    // Select 3 random wrong answers from remaining available countries
     const wrongAnswers = [];
     const tempAvailable = [...availableCountries];
     
@@ -283,24 +378,91 @@ function loadQuestion() {
         answers: allAnswers
     };
 
-    // Display flag
-    flagImage.src = `https://flagcdn.com/256x192/${correctCountry.code}.png`;
-    flagImage.alt = `Flag of ${correctCountry.countryEN}`;
+    // Update UI based on game mode
+    updateQuestionUI();
 
-    // Display answer options (use correct language)
-    answerButtons.forEach((button, index) => {
-        button.classList.remove('is-success', 'is-danger', 'is-focused', 'is-hovered', 'is-active');
-        button.disabled = false;
-        button.blur(); // Remove any lingering focus
-        button.style.outline = 'none';
-        button.style.boxShadow = 'none';
-        const countryName = currentLanguage === 'de' ? allAnswers[index].countryDE : allAnswers[index].countryEN;
-        button.querySelector('.answer-text').textContent = countryName;
-        button.dataset.code = allAnswers[index].code;
-    });
+    // Display answer options based on game mode
+    displayAnswerOptions(allAnswers);
 
     // Start timer
     startTimer();
+}
+
+// Update question UI based on game mode
+function updateQuestionUI() {
+    const country = currentQuestion.correctCountry;
+    
+    switch (gameMode) {
+        case 'flags':
+            // Show flag, hide text
+            flagImageContainer.classList.remove('is-hidden');
+            textQuestionContainer.classList.add('is-hidden');
+            flagImage.src = `https://flagcdn.com/256x192/${country.code}.png`;
+            flagImage.alt = `Flag of ${country.countryEN}`;
+            questionText.textContent = translations[currentLanguage].question;
+            break;
+            
+        case 'textToCapital':
+            // Show country name as text, hide flag
+            flagImageContainer.classList.add('is-hidden');
+            textQuestionContainer.classList.remove('is-hidden');
+            const countryName = currentLanguage === 'de' ? country.countryDE : country.countryEN;
+            textQuestion.textContent = countryName;
+            questionText.textContent = translations[currentLanguage].questionTextToCapital;
+            break;
+            
+        case 'flagToCapital':
+            // Show flag, hide text
+            flagImageContainer.classList.remove('is-hidden');
+            textQuestionContainer.classList.add('is-hidden');
+            flagImage.src = `https://flagcdn.com/256x192/${country.code}.png`;
+            flagImage.alt = `Flag of ${country.countryEN}`;
+            questionText.textContent = translations[currentLanguage].questionFlagToCapital;
+            break;
+            
+        case 'capitalToCountry':
+            // Show capital as text, hide flag
+            flagImageContainer.classList.add('is-hidden');
+            textQuestionContainer.classList.remove('is-hidden');
+            const capitalName = currentLanguage === 'de' ? country.capitalDE : country.capitalEN;
+            textQuestion.textContent = capitalName;
+            questionText.textContent = translations[currentLanguage].questionCapitalToCountry;
+            break;
+    }
+}
+
+// Display answer options based on game mode
+function displayAnswerOptions(allAnswers) {
+    answerButtons.forEach((button, index) => {
+        button.classList.remove('is-success', 'is-danger', 'is-focused', 'is-hovered', 'is-active');
+        button.disabled = false;
+        button.blur();
+        button.style.outline = 'none';
+        button.style.boxShadow = 'none';
+        
+        let answerText = '';
+        
+        switch (gameMode) {
+            case 'flags':
+                // Show country names
+                answerText = currentLanguage === 'de' ? allAnswers[index].countryDE : allAnswers[index].countryEN;
+                break;
+                
+            case 'textToCapital':
+            case 'flagToCapital':
+                // Show capital names
+                answerText = currentLanguage === 'de' ? allAnswers[index].capitalDE : allAnswers[index].capitalEN;
+                break;
+                
+            case 'capitalToCountry':
+                // Show country names
+                answerText = currentLanguage === 'de' ? allAnswers[index].countryDE : allAnswers[index].countryEN;
+                break;
+        }
+        
+        button.querySelector('.answer-text').textContent = answerText;
+        button.dataset.code = allAnswers[index].code;
+    });
 }
 
 // Handle answer selection

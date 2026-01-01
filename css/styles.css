@@ -466,3 +466,110 @@ body {
         font-size: 1rem !important;
     }
 }
+
+/* Game Mode Selection Modal Styling */
+.game-mode-button {
+    text-align: left !important;
+    padding: 1rem !important;
+    margin-bottom: 0.75rem !important;
+    height: auto !important;
+    transition: all 0.3s ease !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+}
+
+.game-mode-button:hover {
+    transform: translateX(10px) !important;
+    box-shadow: 0 6px 12px rgba(48, 134, 149, 0.3) !important;
+}
+
+.game-mode-button span:not(.icon) {
+    text-align: left;
+}
+
+.game-mode-button strong {
+    display: block;
+    font-size: 1rem;
+    margin-bottom: 0.25rem;
+}
+
+.game-mode-button small {
+    display: block;
+    opacity: 0.9;
+    font-size: 0.8rem;
+}
+
+/* Text Question Display */
+#textQuestionContainer {
+    padding: 2rem;
+    min-height: 192px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#textQuestion {
+    color: var(--color-teal);
+    font-weight: bold;
+}
+
+/* Start Screen Buttons */
+#startScreen .buttons {
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: center;
+}
+
+#startScreen .button {
+    font-size: 1rem !important;
+    font-weight: 500;
+}
+
+#startScreen .button.is-large {
+    min-width: 250px;
+    height: auto;
+    padding: 1rem 1.5rem !important;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    white-space: normal;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    line-height: 1.5;
+}
+
+#startScreen .button.is-large .icon {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#startScreen .button.is-large span:not(.icon) {
+    text-align: center;
+}
+
+@media screen and (max-width: 768px) {
+    #startScreen .buttons {
+        flex-direction: column;
+    }
+    
+    #startScreen .button.is-large {
+        min-width: 100%;
+        width: 100%;
+        padding: 1.25rem 1rem !important;
+    }
+    
+    .game-mode-button strong {
+        font-size: 1rem;
+    }
+    
+    .game-mode-button small {
+        font-size: 0.75rem;
+    }
+    
+    #textQuestion {
+        font-size: 1.5rem !important;
+    }
+}
