@@ -2,42 +2,58 @@
   {
     "countryEN": "Andorra",
     "countryDE": "Andorra",
-    "code": "ad"
+    "code": "ad",
+    "capitalEN": "Andorra la Vella",
+    "capitalDE": "Andorra la Vella"
   },
   {
     "countryEN": "United Arab Emirates",
     "countryDE": "Vereinigte Arabische Emirate",
-    "code": "ae"
+    "code": "ae",
+    "capitalEN": "Abu Dhabi",
+    "capitalDE": "Abu Dhabi"
   },
   {
     "countryEN": "Afghanistan",
     "countryDE": "Afghanistan",
-    "code": "af"
+    "code": "af",
+    "capitalEN": "Kabul",
+    "capitalDE": "Kabul"
   },
   {
     "countryEN": "Antigua and Barbuda",
     "countryDE": "Antigua und Barbuda",
-    "code": "ag"
+    "code": "ag",
+    "capitalEN": "Saint John's",
+    "capitalDE": "Saint John's"
   },
   {
     "countryEN": "Anguilla",
     "countryDE": "Anguilla",
-    "code": "ai"
+    "code": "ai",
+    "capitalEN": "The Valley",
+    "capitalDE": "The Valley"
   },
   {
     "countryEN": "Albania",
     "countryDE": "Albanien",
-    "code": "al"
+    "code": "al",
+    "capitalEN": "Tirana",
+    "capitalDE": "Tirana"
   },
   {
     "countryEN": "Armenia",
     "countryDE": "Armenien",
-    "code": "am"
+    "code": "am",
+    "capitalEN": "Yerevan",
+    "capitalDE": "Eriwan"
   },
   {
     "countryEN": "Angola",
     "countryDE": "Angola",
-    "code": "ao"
+    "code": "ao",
+    "capitalEN": "Luanda",
+    "capitalDE": "Luanda"
   },
   {
     "countryEN": "Antarctica",
@@ -47,97 +63,135 @@
   {
     "countryEN": "Argentina",
     "countryDE": "Argentinien",
-    "code": "ar"
+    "code": "ar",
+    "capitalEN": "Buenos Aires",
+    "capitalDE": "Buenos Aires"
   },
   {
     "countryEN": "American Samoa",
     "countryDE": "Amerikanisch-Samoa",
-    "code": "as"
+    "code": "as",
+    "capitalEN": "Pago Pago",
+    "capitalDE": "Pago Pago"
   },
   {
     "countryEN": "Austria",
     "countryDE": "Österreich",
-    "code": "at"
+    "code": "at",
+    "capitalEN": "Vienna",
+    "capitalDE": "Wien"
   },
   {
     "countryEN": "Australia",
     "countryDE": "Australien",
-    "code": "au"
+    "code": "au",
+    "capitalEN": "Canberra",
+    "capitalDE": "Canberra"
   },
   {
     "countryEN": "Aruba",
     "countryDE": "Aruba",
-    "code": "aw"
+    "code": "aw",
+    "capitalEN": "Oranjestad",
+    "capitalDE": "Oranjestad"
   },
   {
     "countryEN": "Åland Islands",
     "countryDE": "Åland",
-    "code": "ax"
+    "code": "ax",
+    "capitalEN": "Mariehamn",
+    "capitalDE": "Mariehamn"
   },
   {
     "countryEN": "Azerbaijan",
     "countryDE": "Aserbaidschan",
-    "code": "az"
+    "code": "az",
+    "capitalEN": "Baku",
+    "capitalDE": "Baku"
   },
   {
     "countryEN": "Bosnia and Herzegovina",
     "countryDE": "Bosnien und Herzegowina",
-    "code": "ba"
+    "code": "ba",
+    "capitalEN": "Sarajevo",
+    "capitalDE": "Sarajevo"
   },
   {
     "countryEN": "Barbados",
     "countryDE": "Barbados",
-    "code": "bb"
+    "code": "bb",
+    "capitalEN": "Bridgetown",
+    "capitalDE": "Bridgetown"
   },
   {
     "countryEN": "Bangladesh",
     "countryDE": "Bangladesch",
-    "code": "bd"
+    "code": "bd",
+    "capitalEN": "Dhaka",
+    "capitalDE": "Dhaka"
   },
   {
     "countryEN": "Belgium",
     "countryDE": "Belgien",
-    "code": "be"
+    "code": "be",
+    "capitalEN": "Brussels",
+    "capitalDE": "Brüssel"
   },
   {
     "countryEN": "Burkina Faso",
     "countryDE": "Burkina Faso",
-    "code": "bf"
+    "code": "bf",
+    "capitalEN": "Ouagadougou",
+    "capitalDE": "Ouagadougou"
   },
   {
     "countryEN": "Bulgaria",
     "countryDE": "Bulgarien",
-    "code": "bg"
+    "code": "bg",
+    "capitalEN": "Sofia",
+    "capitalDE": "Sofia"
   },
   {
     "countryEN": "Bahrain",
     "countryDE": "Bahrain",
-    "code": "bh"
+    "code": "bh",
+    "capitalEN": "Manama",
+    "capitalDE": "Manama"
   },
   {
     "countryEN": "Burundi",
     "countryDE": "Burundi",
-    "code": "bi"
+    "code": "bi",
+    "capitalEN": "Gitega",
+    "capitalDE": "Gitega"
   },
   {
     "countryEN": "Benin",
     "countryDE": "Benin",
-    "code": "bj"
+    "code": "bj",
+    "capitalEN": "Porto-Novo",
+    "capitalDE": "Porto-Novo"
   },
   {
     "countryEN": "Saint Barthélemy",
     "countryDE": "Saint-Barthélemy",
-    "code": "bl"
+    "code": "bl",
+    "capitalEN": "Gustavia",
+    "capitalDE": "Gustavia"
   },
   {
     "countryEN": "Bermuda",
     "countryDE": "Bermuda",
-    "code": "bm"
+    "code": "bm",
+    "capitalEN": "Hamilton",
+    "capitalDE": "Hamilton"
   },
   {
     "countryEN": "Brunei Darussalam",
     "countryDE": "Brunei",
-    "code": "bn"
+    "code": "bn",
+    "capitalEN": "Bandar Seri Begawan",
+    "capitalDE": "Bandar Seri Begawan"
   },
   {
     "countryEN": "Bolivia",
@@ -147,17 +201,23 @@
   {
     "countryEN": "Brazil",
     "countryDE": "Brasilien",
-    "code": "br"
+    "code": "br",
+    "capitalEN": "Brasília",
+    "capitalDE": "Brasília"
   },
   {
     "countryEN": "Bahamas",
     "countryDE": "Bahamas",
-    "code": "bs"
+    "code": "bs",
+    "capitalEN": "Nassau",
+    "capitalDE": "Nassau"
   },
   {
     "countryEN": "Bhutan",
     "countryDE": "Bhutan",
-    "code": "bt"
+    "code": "bt",
+    "capitalEN": "Thimphu",
+    "capitalDE": "Thimphu"
   },
   {
     "countryEN": "Bouvet Island",
@@ -167,277 +227,387 @@
   {
     "countryEN": "Botswana",
     "countryDE": "Botswana",
-    "code": "bw"
+    "code": "bw",
+    "capitalEN": "Gaborone",
+    "capitalDE": "Gaborone"
   },
   {
     "countryEN": "Belarus",
     "countryDE": "Weißrussland",
-    "code": "by"
+    "code": "by",
+    "capitalEN": "Minsk",
+    "capitalDE": "Minsk"
   },
   {
     "countryEN": "Belize",
     "countryDE": "Belize",
-    "code": "bz"
+    "code": "bz",
+    "capitalEN": "Belmopan",
+    "capitalDE": "Belmopan"
   },
   {
     "countryEN": "Canada",
     "countryDE": "Kanada",
-    "code": "ca"
+    "code": "ca",
+    "capitalEN": "Ottawa",
+    "capitalDE": "Ottawa"
   },
   {
     "countryEN": "Cocos (Keeling) Islands",
     "countryDE": "Kokosinseln",
-    "code": "cc"
+    "code": "cc",
+    "capitalEN": "West Island",
+    "capitalDE": "West Island"
   },
   {
     "countryEN": "Congo (Democratic Republic of the)",
     "countryDE": "Demokratische Republik Kongo",
-    "code": "cd"
+    "code": "cd",
+    "capitalEN": "Kinshasa",
+    "capitalDE": "Kinshasa"
   },
   {
     "countryEN": "Central African Republic",
     "countryDE": "Zentralafrikanische Republik",
-    "code": "cf"
+    "code": "cf",
+    "capitalEN": "Bangui",
+    "capitalDE": "Bangui"
   },
   {
     "countryEN": "Congo",
     "countryDE": "Republik Kongo",
-    "code": "cg"
+    "code": "cg",
+    "capitalEN": "Brazzaville",
+    "capitalDE": "Brazzaville"
   },
   {
     "countryEN": "Switzerland",
     "countryDE": "Schweiz",
-    "code": "ch"
+    "code": "ch",
+    "capitalEN": "Bern",
+    "capitalDE": "Bern"
   },
   {
     "countryEN": "Côte d'Ivoire",
     "countryDE": "Elfenbeinküste",
-    "code": "ci"
+    "code": "ci",
+    "capitalEN": "Yamoussoukro",
+    "capitalDE": "Yamoussoukro"
   },
   {
     "countryEN": "Cook Islands",
     "countryDE": "Cookinseln",
-    "code": "ck"
+    "code": "ck",
+    "capitalEN": "Avarua",
+    "capitalDE": "Avarua"
   },
   {
     "countryEN": "Chile",
     "countryDE": "Chile",
-    "code": "cl"
+    "code": "cl",
+    "capitalEN": "Santiago",
+    "capitalDE": "Santiago de Chile"
   },
   {
     "countryEN": "Cameroon",
     "countryDE": "Kamerun",
-    "code": "cm"
+    "code": "cm",
+    "capitalEN": "Yaoundé",
+    "capitalDE": "Yaoundé"
   },
   {
     "countryEN": "China",
     "countryDE": "Volksrepublik China",
-    "code": "cn"
+    "code": "cn",
+    "capitalEN": "Beijing",
+    "capitalDE": "Peking"
   },
   {
     "countryEN": "Colombia",
     "countryDE": "Kolumbien",
-    "code": "co"
+    "code": "co",
+    "capitalEN": "Bogotá",
+    "capitalDE": "Bogotá"
   },
   {
     "countryEN": "Costa Rica",
     "countryDE": "Costa Rica",
-    "code": "cr"
+    "code": "cr",
+    "capitalEN": "San José",
+    "capitalDE": "San José"
   },
   {
     "countryEN": "Cuba",
     "countryDE": "Kuba",
-    "code": "cu"
+    "code": "cu",
+    "capitalEN": "Havana",
+    "capitalDE": "Havanna"
   },
   {
     "countryEN": "Cabo Verde",
     "countryDE": "Kap Verde",
-    "code": "cv"
+    "code": "cv",
+    "capitalEN": "Praia",
+    "capitalDE": "Praia"
   },
   {
     "countryEN": "Curaçao",
     "countryDE": "Curaçao",
-    "code": "cw"
+    "code": "cw",
+    "capitalEN": "Willemstad",
+    "capitalDE": "Willemstad"
   },
   {
     "countryEN": "Christmas Island",
     "countryDE": "Weihnachtsinsel",
-    "code": "cx"
+    "code": "cx",
+    "capitalEN": "Flying Fish Cove",
+    "capitalDE": "Flying Fish Cove"
   },
   {
     "countryEN": "Cyprus",
     "countryDE": "Zypern",
-    "code": "cy"
+    "code": "cy",
+    "capitalEN": "Nicosia",
+    "capitalDE": "Nikosia"
   },
   {
     "countryEN": "Czech Republic",
     "countryDE": "Tschechien",
-    "code": "cz"
+    "code": "cz",
+    "capitalEN": "Prague",
+    "capitalDE": "Prag"
   },
   {
     "countryEN": "Germany",
     "countryDE": "Deutschland",
-    "code": "de"
+    "code": "de",
+    "capitalEN": "Berlin",
+    "capitalDE": "Berlin"
   },
   {
     "countryEN": "Djibouti",
     "countryDE": "Dschibuti",
-    "code": "dj"
+    "code": "dj",
+    "capitalEN": "Djibouti",
+    "capitalDE": "Dschibuti"
   },
   {
     "countryEN": "Denmark",
     "countryDE": "Dänemark",
-    "code": "dk"
+    "code": "dk",
+    "capitalEN": "Copenhagen",
+    "capitalDE": "Kopenhagen"
   },
   {
     "countryEN": "Dominica",
     "countryDE": "Dominica",
-    "code": "dm"
+    "code": "dm",
+    "capitalEN": "Roseau",
+    "capitalDE": "Roseau"
   },
   {
     "countryEN": "Dominican Republic",
     "countryDE": "Dominikanische Republik",
-    "code": "do"
+    "code": "do",
+    "capitalEN": "Santo Domingo",
+    "capitalDE": "Santo Domingo"
   },
   {
     "countryEN": "Algeria",
     "countryDE": "Algerien",
-    "code": "dz"
+    "code": "dz",
+    "capitalEN": "Algiers",
+    "capitalDE": "Algier"
   },
   {
     "countryEN": "Ecuador",
     "countryDE": "Ecuador",
-    "code": "ec"
+    "code": "ec",
+    "capitalEN": "Quito",
+    "capitalDE": "Quito"
   },
   {
     "countryEN": "Estonia",
     "countryDE": "Estland",
-    "code": "ee"
+    "code": "ee",
+    "capitalEN": "Tallinn",
+    "capitalDE": "Tallinn"
   },
   {
     "countryEN": "Egypt",
     "countryDE": "Ägypten",
-    "code": "eg"
+    "code": "eg",
+    "capitalEN": "Cairo",
+    "capitalDE": "Kairo"
   },
   {
     "countryEN": "Western Sahara",
     "countryDE": "Westsahara",
-    "code": "eh"
+    "code": "eh",
+    "capitalEN": "El Aaiún",
+    "capitalDE": "El Aaiún"
   },
   {
     "countryEN": "Eritrea",
     "countryDE": "Eritrea",
-    "code": "er"
+    "code": "er",
+    "capitalEN": "Asmara",
+    "capitalDE": "Asmara"
   },
   {
     "countryEN": "Spain",
     "countryDE": "Spanien",
-    "code": "es"
+    "code": "es",
+    "capitalEN": "Madrid",
+    "capitalDE": "Madrid"
   },
   {
     "countryEN": "Ethiopia",
     "countryDE": "Äthiopien",
-    "code": "et"
+    "code": "et",
+    "capitalEN": "Addis Ababa",
+    "capitalDE": "Addis Abeba"
   },
   {
     "countryEN": "Finland",
     "countryDE": "Finnland",
-    "code": "fi"
+    "code": "fi",
+    "capitalEN": "Helsinki",
+    "capitalDE": "Helsinki"
   },
   {
     "countryEN": "Fiji",
     "countryDE": "Fidschi",
-    "code": "fj"
+    "code": "fj",
+    "capitalEN": "Suva",
+    "capitalDE": "Suva"
   },
   {
     "countryEN": "Falkland Islands (Malvinas)",
     "countryDE": "Falklandinseln",
-    "code": "fk"
+    "code": "fk",
+    "capitalEN": "Stanley",
+    "capitalDE": "Stanley"
   },
   {
     "countryEN": "Micronesia (Federated States of)",
     "countryDE": "Mikronesien",
-    "code": "fm"
+    "code": "fm",
+    "capitalEN": "Palikir",
+    "capitalDE": "Palikir"
   },
   {
     "countryEN": "Faroe Islands",
     "countryDE": "Färöer",
-    "code": "fo"
+    "code": "fo",
+    "capitalEN": "Tórshavn",
+    "capitalDE": "Tórshavn"
   },
   {
     "countryEN": "France",
     "countryDE": "Frankreich",
-    "code": "fr"
+    "code": "fr",
+    "capitalEN": "Paris",
+    "capitalDE": "Paris"
   },
   {
     "countryEN": "Gabon",
     "countryDE": "Gabun",
-    "code": "ga"
+    "code": "ga",
+    "capitalEN": "Libreville",
+    "capitalDE": "Libreville"
   },
   {
     "countryEN": "United Kingdom of Great Britain and Northern Ireland",
     "countryDE": "Vereinigtes Königreich",
-    "code": "gb"
+    "code": "gb",
+    "capitalEN": "London",
+    "capitalDE": "London"
   },
   {
     "countryEN": "Grenada",
     "countryDE": "Grenada",
-    "code": "gd"
+    "code": "gd",
+    "capitalEN": "St. George's",
+    "capitalDE": "St. George's"
   },
   {
     "countryEN": "Georgia",
     "countryDE": "Georgien",
-    "code": "ge"
+    "code": "ge",
+    "capitalEN": "Tbilisi",
+    "capitalDE": "Tiflis"
   },
   {
     "countryEN": "French Guiana",
     "countryDE": "Französisch-Guayana",
-    "code": "gf"
+    "code": "gf",
+    "capitalEN": "Cayenne",
+    "capitalDE": "Cayenne"
   },
   {
     "countryEN": "Guernsey",
     "countryDE": "Guernsey",
-    "code": "gg"
+    "code": "gg",
+    "capitalEN": "St. Peter Port",
+    "capitalDE": "St. Peter Port"
   },
   {
     "countryEN": "Ghana",
     "countryDE": "Ghana",
-    "code": "gh"
+    "code": "gh",
+    "capitalEN": "Accra",
+    "capitalDE": "Accra"
   },
   {
     "countryEN": "Gibraltar",
     "countryDE": "Gibraltar",
-    "code": "gi"
+    "code": "gi",
+    "capitalEN": "Gibraltar",
+    "capitalDE": "Gibraltar"
   },
   {
     "countryEN": "Greenland",
     "countryDE": "Grönland",
-    "code": "gl"
+    "code": "gl",
+    "capitalEN": "Nuuk",
+    "capitalDE": "Nuuk"
   },
   {
     "countryEN": "Gambia",
     "countryDE": "Gambia",
-    "code": "gm"
+    "code": "gm",
+    "capitalEN": "Banjul",
+    "capitalDE": "Banjul"
   },
   {
     "countryEN": "Guinea",
     "countryDE": "Guinea",
-    "code": "gn"
+    "code": "gn",
+    "capitalEN": "Conakry",
+    "capitalDE": "Conakry"
   },
   {
     "countryEN": "Guadeloupe",
     "countryDE": "Guadeloupe",
-    "code": "gp"
+    "code": "gp",
+    "capitalEN": "Basse-Terre",
+    "capitalDE": "Basse-Terre"
   },
   {
     "countryEN": "Equatorial Guinea",
     "countryDE": "Äquatorialguinea",
-    "code": "gq"
+    "code": "gq",
+    "capitalEN": "Malabo",
+    "capitalDE": "Malabo"
   },
   {
     "countryEN": "Greece",
     "countryDE": "Griechenland",
-    "code": "gr"
+    "code": "gr",
+    "capitalEN": "Athens",
+    "capitalDE": "Athen"
   },
   {
     "countryEN": "South Georgia and the South Sandwich Islands",
@@ -447,27 +617,37 @@
   {
     "countryEN": "Guatemala",
     "countryDE": "Guatemala",
-    "code": "gt"
+    "code": "gt",
+    "capitalEN": "Guatemala City",
+    "capitalDE": "Guatemala-Stadt"
   },
   {
     "countryEN": "Guam",
     "countryDE": "Guam",
-    "code": "gu"
+    "code": "gu",
+    "capitalEN": "Hagåtña",
+    "capitalDE": "Hagåtña"
   },
   {
     "countryEN": "Guinea-Bissau",
     "countryDE": "Guinea-Bissau",
-    "code": "gw"
+    "code": "gw",
+    "capitalEN": "Bissau",
+    "capitalDE": "Bissau"
   },
   {
     "countryEN": "Guyana",
     "countryDE": "Guyana",
-    "code": "gy"
+    "code": "gy",
+    "capitalEN": "Georgetown",
+    "capitalDE": "Georgetown"
   },
   {
     "countryEN": "Hong Kong",
     "countryDE": "Hongkong",
-    "code": "hk"
+    "code": "hk",
+    "capitalEN": "Hong Kong",
+    "capitalDE": "Hongkong"
   },
   {
     "countryEN": "Heard Island and McDonald Islands",
@@ -477,47 +657,65 @@
   {
     "countryEN": "Honduras",
     "countryDE": "Honduras",
-    "code": "hn"
+    "code": "hn",
+    "capitalEN": "Tegucigalpa",
+    "capitalDE": "Tegucigalpa"
   },
   {
     "countryEN": "Croatia",
     "countryDE": "Kroatien",
-    "code": "hr"
+    "code": "hr",
+    "capitalEN": "Zagreb",
+    "capitalDE": "Zagreb"
   },
   {
     "countryEN": "Haiti",
     "countryDE": "Haiti",
-    "code": "ht"
+    "code": "ht",
+    "capitalEN": "Port-au-Prince",
+    "capitalDE": "Port-au-Prince"
   },
   {
     "countryEN": "Hungary",
     "countryDE": "Ungarn",
-    "code": "hu"
+    "code": "hu",
+    "capitalEN": "Budapest",
+    "capitalDE": "Budapest"
   },
   {
     "countryEN": "Indonesia",
     "countryDE": "Indonesien",
-    "code": "id"
+    "code": "id",
+    "capitalEN": "Jakarta",
+    "capitalDE": "Jakarta"
   },
   {
     "countryEN": "Ireland",
     "countryDE": "Irland",
-    "code": "ie"
+    "code": "ie",
+    "capitalEN": "Dublin",
+    "capitalDE": "Dublin"
   },
   {
     "countryEN": "Israel",
     "countryDE": "Israel",
-    "code": "il"
+    "code": "il",
+    "capitalEN": "Jerusalem",
+    "capitalDE": "Jerusalem"
   },
   {
     "countryEN": "Isle of Man",
     "countryDE": "Isle of Man",
-    "code": "im"
+    "code": "im",
+    "capitalEN": "Douglas",
+    "capitalDE": "Douglas"
   },
   {
     "countryEN": "India",
     "countryDE": "Indien",
-    "code": "in"
+    "code": "in",
+    "capitalEN": "New Delhi",
+    "capitalDE": "Neu-Delhi"
   },
   {
     "countryEN": "British Indian Ocean Territory",
@@ -527,547 +725,765 @@
   {
     "countryEN": "Iraq",
     "countryDE": "Irak",
-    "code": "iq"
+    "code": "iq",
+    "capitalEN": "Baghdad",
+    "capitalDE": "Bagdad"
   },
   {
     "countryEN": "Iran",
     "countryDE": "Iran",
-    "code": "ir"
+    "code": "ir",
+    "capitalEN": "Tehran",
+    "capitalDE": "Teheran"
   },
   {
     "countryEN": "Iceland",
     "countryDE": "Island",
-    "code": "is"
+    "code": "is",
+    "capitalEN": "Reykjavik",
+    "capitalDE": "Reykjavík"
   },
   {
     "countryEN": "Italy",
     "countryDE": "Italien",
-    "code": "it"
+    "code": "it",
+    "capitalEN": "Rome",
+    "capitalDE": "Rom"
   },
   {
     "countryEN": "Jersey",
     "countryDE": "Jersey",
-    "code": "je"
+    "code": "je",
+    "capitalEN": "Saint Helier",
+    "capitalDE": "Saint Helier"
   },
   {
     "countryEN": "Jamaica",
     "countryDE": "Jamaika",
-    "code": "jm"
+    "code": "jm",
+    "capitalEN": "Kingston",
+    "capitalDE": "Kingston"
   },
   {
     "countryEN": "Jordan",
     "countryDE": "Jordanien",
-    "code": "jo"
+    "code": "jo",
+    "capitalEN": "Amman",
+    "capitalDE": "Amman"
   },
   {
     "countryEN": "Japan",
     "countryDE": "Japan",
-    "code": "jp"
+    "code": "jp",
+    "capitalEN": "Tokyo",
+    "capitalDE": "Tokio"
   },
   {
     "countryEN": "Kenya",
     "countryDE": "Kenia",
-    "code": "ke"
+    "code": "ke",
+    "capitalEN": "Nairobi",
+    "capitalDE": "Nairobi"
   },
   {
     "countryEN": "Kyrgyzstan",
     "countryDE": "Kirgisistan",
-    "code": "kg"
+    "code": "kg",
+    "capitalEN": "Bishkek",
+    "capitalDE": "Bischkek"
   },
   {
     "countryEN": "Cambodia",
     "countryDE": "Kambodscha",
-    "code": "kh"
+    "code": "kh",
+    "capitalEN": "Phnom Penh",
+    "capitalDE": "Phnom Penh"
   },
   {
     "countryEN": "Kiribati",
     "countryDE": "Kiribati",
-    "code": "ki"
+    "code": "ki",
+    "capitalEN": "Tarawa",
+    "capitalDE": "Tarawa"
   },
   {
     "countryEN": "Comoros",
     "countryDE": "Komoren",
-    "code": "km"
+    "code": "km",
+    "capitalEN": "Moroni",
+    "capitalDE": "Moroni"
   },
   {
     "countryEN": "Saint Kitts and Nevis",
     "countryDE": "St. Kitts und Nevis",
-    "code": "kn"
+    "code": "kn",
+    "capitalEN": "Basseterre",
+    "capitalDE": "Basseterre"
   },
   {
     "countryEN": "Korea (Democratic People's Republic of)",
     "countryDE": "Nordkorea",
-    "code": "kp"
+    "code": "kp",
+    "capitalEN": "Pyongyang",
+    "capitalDE": "Pjöngjang"
   },
   {
     "countryEN": "Korea (Republic of)",
     "countryDE": "Südkorea",
-    "code": "kr"
+    "code": "kr",
+    "capitalEN": "Seoul",
+    "capitalDE": "Seoul"
   },
   {
     "countryEN": "Kuwait",
     "countryDE": "Kuwait",
-    "code": "kw"
+    "code": "kw",
+    "capitalEN": "Kuwait City",
+    "capitalDE": "Kuwait-Stadt"
   },
   {
     "countryEN": "Cayman Islands",
     "countryDE": "Cayman Islands",
-    "code": "ky"
+    "code": "ky",
+    "capitalEN": "George Town",
+    "capitalDE": "George Town"
   },
   {
     "countryEN": "Kazakhstan",
     "countryDE": "Kasachstan",
-    "code": "kz"
+    "code": "kz",
+    "capitalEN": "Astana",
+    "capitalDE": "Astana"
   },
   {
     "countryEN": "Lao People's Democratic Republic",
     "countryDE": "Laos",
-    "code": "la"
+    "code": "la",
+    "capitalEN": "Vientiane",
+    "capitalDE": "Vientiane"
   },
   {
     "countryEN": "Lebanon",
     "countryDE": "Libanon",
-    "code": "lb"
+    "code": "lb",
+    "capitalEN": "Beirut",
+    "capitalDE": "Beirut"
   },
   {
     "countryEN": "Saint Lucia",
     "countryDE": "St. Lucia",
-    "code": "lc"
+    "code": "lc",
+    "capitalEN": "Castries",
+    "capitalDE": "Castries"
   },
   {
     "countryEN": "Liechtenstein",
     "countryDE": "Liechtenstein",
-    "code": "li"
+    "code": "li",
+    "capitalEN": "Vaduz",
+    "capitalDE": "Vaduz"
   },
   {
     "countryEN": "Sri Lanka",
     "countryDE": "Sri Lanka",
-    "code": "lk"
+    "code": "lk",
+    "capitalEN": "Sri Jayawardenepura Kotte",
+    "capitalDE": "Sri Jayawardenepura Kotte"
   },
   {
     "countryEN": "Liberia",
     "countryDE": "Liberia",
-    "code": "lr"
+    "code": "lr",
+    "capitalEN": "Monrovia",
+    "capitalDE": "Monrovia"
   },
   {
     "countryEN": "Lesotho",
     "countryDE": "Lesotho",
-    "code": "ls"
+    "code": "ls",
+    "capitalEN": "Maseru",
+    "capitalDE": "Maseru"
   },
   {
     "countryEN": "Lithuania",
     "countryDE": "Litauen",
-    "code": "lt"
+    "code": "lt",
+    "capitalEN": "Vilnius",
+    "capitalDE": "Vilnius"
   },
   {
     "countryEN": "Luxembourg",
     "countryDE": "Luxemburg",
-    "code": "lu"
+    "code": "lu",
+    "capitalEN": "Luxembourg",
+    "capitalDE": "Luxemburg"
   },
   {
     "countryEN": "Latvia",
     "countryDE": "Lettland",
-    "code": "lv"
+    "code": "lv",
+    "capitalEN": "Riga",
+    "capitalDE": "Riga"
   },
   {
     "countryEN": "Libya",
     "countryDE": "Libyen",
-    "code": "ly"
+    "code": "ly",
+    "capitalEN": "Tripoli",
+    "capitalDE": "Tripolis"
   },
   {
     "countryEN": "Morocco",
     "countryDE": "Marokko",
-    "code": "ma"
+    "code": "ma",
+    "capitalEN": "Rabat",
+    "capitalDE": "Rabat"
   },
   {
     "countryEN": "Monaco",
     "countryDE": "Monaco",
-    "code": "mc"
+    "code": "mc",
+    "capitalEN": "Monaco",
+    "capitalDE": "Monaco"
   },
   {
     "countryEN": "Moldova (Republic of)",
     "countryDE": "Moldau",
-    "code": "md"
+    "code": "md",
+    "capitalEN": "Chișinău",
+    "capitalDE": "Chișinău"
   },
   {
     "countryEN": "Montenegro",
     "countryDE": "Montenegro",
-    "code": "me"
+    "code": "me",
+    "capitalEN": "Podgorica",
+    "capitalDE": "Podgorica"
   },
   {
     "countryEN": "Saint Martin (French part)",
     "countryDE": "Saint-Martin",
-    "code": "mf"
+    "code": "mf",
+    "capitalEN": "Marigot",
+    "capitalDE": "Marigot"
   },
   {
     "countryEN": "Madagascar",
     "countryDE": "Madagaskar",
-    "code": "mg"
+    "code": "mg",
+    "capitalEN": "Antananarivo",
+    "capitalDE": "Antananarivo"
   },
   {
     "countryEN": "Marshall Islands",
     "countryDE": "Marshallinseln",
-    "code": "mh"
+    "code": "mh",
+    "capitalEN": "Majuro",
+    "capitalDE": "Majuro"
   },
   {
     "countryEN": "Macedonia (the former Yugoslav Republic of)",
     "countryDE": "Nordmazedonien",
-    "code": "mk"
+    "code": "mk",
+    "capitalEN": "Skopje",
+    "capitalDE": "Skopje"
   },
   {
     "countryEN": "Mali",
     "countryDE": "Mali",
-    "code": "ml"
+    "code": "ml",
+    "capitalEN": "Bamako",
+    "capitalDE": "Bamako"
   },
   {
     "countryEN": "Myanmar",
     "countryDE": "Myanmar",
-    "code": "mm"
+    "code": "mm",
+    "capitalEN": "Naypyidaw",
+    "capitalDE": "Naypyidaw"
   },
   {
     "countryEN": "Mongolia",
     "countryDE": "Mongolei",
-    "code": "mn"
+    "code": "mn",
+    "capitalEN": "Ulaanbaatar",
+    "capitalDE": "Ulaanbaatar"
   },
   {
     "countryEN": "Macao",
     "countryDE": "Macau",
-    "code": "mo"
+    "code": "mo",
+    "capitalEN": "Macau",
+    "capitalDE": "Macau"
   },
   {
     "countryEN": "Northern Mariana Islands",
     "countryDE": "Nördliche Marianen",
-    "code": "mp"
+    "code": "mp",
+    "capitalEN": "Saipan",
+    "capitalDE": "Saipan"
   },
   {
     "countryEN": "Martinique",
     "countryDE": "Martinique",
-    "code": "mq"
+    "code": "mq",
+    "capitalEN": "Fort-de-France",
+    "capitalDE": "Fort-de-France"
   },
   {
     "countryEN": "Mauritania",
     "countryDE": "Mauretanien",
-    "code": "mr"
+    "code": "mr",
+    "capitalEN": "Nouakchott",
+    "capitalDE": "Nouakchott"
   },
   {
     "countryEN": "Montserrat",
     "countryDE": "Montserrat",
-    "code": "ms"
+    "code": "ms",
+    "capitalEN": "Plymouth",
+    "capitalDE": "Plymouth"
   },
   {
     "countryEN": "Malta",
     "countryDE": "Malta",
-    "code": "mt"
+    "code": "mt",
+    "capitalEN": "Valletta",
+    "capitalDE": "Valletta"
   },
   {
     "countryEN": "Mauritius",
     "countryDE": "Mauritius",
-    "code": "mu"
+    "code": "mu",
+    "capitalEN": "Port Louis",
+    "capitalDE": "Port Louis"
   },
   {
     "countryEN": "Maldives",
     "countryDE": "Malediven",
-    "code": "mv"
+    "code": "mv",
+    "capitalEN": "Malé",
+    "capitalDE": "Malé"
   },
   {
     "countryEN": "Malawi",
     "countryDE": "Malawi",
-    "code": "mw"
+    "code": "mw",
+    "capitalEN": "Lilongwe",
+    "capitalDE": "Lilongwe"
   },
   {
     "countryEN": "Mexico",
     "countryDE": "Mexiko",
-    "code": "mx"
+    "code": "mx",
+    "capitalEN": "Mexico City",
+    "capitalDE": "Mexiko-Stadt"
   },
   {
     "countryEN": "Malaysia",
     "countryDE": "Malaysia",
-    "code": "my"
+    "code": "my",
+    "capitalEN": "Kuala Lumpur",
+    "capitalDE": "Kuala Lumpur"
   },
   {
     "countryEN": "Mozambique",
     "countryDE": "Mosambik",
-    "code": "mz"
+    "code": "mz",
+    "capitalEN": "Maputo",
+    "capitalDE": "Maputo"
   },
   {
     "countryEN": "Namibia",
     "countryDE": "Namibia",
-    "code": "na"
+    "code": "na",
+    "capitalEN": "Windhoek",
+    "capitalDE": "Windhoek"
   },
   {
     "countryEN": "New Caledonia",
     "countryDE": "Neukaledonien",
-    "code": "nc"
+    "code": "nc",
+    "capitalEN": "Nouméa",
+    "capitalDE": "Nouméa"
   },
   {
     "countryEN": "Niger",
     "countryDE": "Niger",
-    "code": "ne"
+    "code": "ne",
+    "capitalEN": "Niamey",
+    "capitalDE": "Niamey"
   },
   {
     "countryEN": "Norfolk Island",
     "countryDE": "Norfolkinsel",
-    "code": "nf"
+    "code": "nf",
+    "capitalEN": "Kingston",
+    "capitalDE": "Kingston"
   },
   {
     "countryEN": "Nigeria",
     "countryDE": "Nigeria",
-    "code": "ng"
+    "code": "ng",
+    "capitalEN": "Abuja",
+    "capitalDE": "Abuja"
   },
   {
     "countryEN": "Nicaragua",
     "countryDE": "Nicaragua",
-    "code": "ni"
+    "code": "ni",
+    "capitalEN": "Managua",
+    "capitalDE": "Managua"
   },
   {
     "countryEN": "Netherlands",
     "countryDE": "Niederlande",
-    "code": "nl"
+    "code": "nl",
+    "capitalEN": "Amsterdam",
+    "capitalDE": "Amsterdam"
   },
   {
     "countryEN": "Norway",
     "countryDE": "Norwegen",
-    "code": "no"
+    "code": "no",
+    "capitalEN": "Oslo",
+    "capitalDE": "Oslo"
   },
   {
     "countryEN": "Nepal",
     "countryDE": "Nepal",
-    "code": "np"
+    "code": "np",
+    "capitalEN": "Kathmandu",
+    "capitalDE": "Kathmandu"
   },
   {
     "countryEN": "Nauru",
     "countryDE": "Nauru",
-    "code": "nr"
+    "code": "nr",
+    "capitalEN": "Yaren",
+    "capitalDE": "Yaren"
   },
   {
     "countryEN": "Niue",
     "countryDE": "Niue",
-    "code": "nu"
+    "code": "nu",
+    "capitalEN": "Alofi",
+    "capitalDE": "Alofi"
   },
   {
     "countryEN": "New Zealand",
     "countryDE": "Neuseeland",
-    "code": "nz"
+    "code": "nz",
+    "capitalEN": "Wellington",
+    "capitalDE": "Wellington"
   },
   {
     "countryEN": "Oman",
     "countryDE": "Oman",
-    "code": "om"
+    "code": "om",
+    "capitalEN": "Muscat",
+    "capitalDE": "Maskat"
   },
   {
     "countryEN": "Panama",
     "countryDE": "Panama",
-    "code": "pa"
+    "code": "pa",
+    "capitalEN": "Panama City",
+    "capitalDE": "Panama-Stadt"
   },
   {
     "countryEN": "Peru",
     "countryDE": "Peru",
-    "code": "pe"
+    "code": "pe",
+    "capitalEN": "Lima",
+    "capitalDE": "Lima"
   },
   {
     "countryEN": "French Polynesia",
     "countryDE": "Französisch-Polynesien",
-    "code": "pf"
+    "code": "pf",
+    "capitalEN": "Papeete",
+    "capitalDE": "Papeete"
   },
   {
     "countryEN": "Papua New Guinea",
     "countryDE": "Papua-Neuguinea",
-    "code": "pg"
+    "code": "pg",
+    "capitalEN": "Port Moresby",
+    "capitalDE": "Port Moresby"
   },
   {
     "countryEN": "Philippines",
     "countryDE": "Philippinen",
-    "code": "ph"
+    "code": "ph",
+    "capitalEN": "Manila",
+    "capitalDE": "Manila"
   },
   {
     "countryEN": "Pakistan",
     "countryDE": "Pakistan",
-    "code": "pk"
+    "code": "pk",
+    "capitalEN": "Islamabad",
+    "capitalDE": "Islamabad"
   },
   {
     "countryEN": "Poland",
     "countryDE": "Polen",
-    "code": "pl"
+    "code": "pl",
+    "capitalEN": "Warsaw",
+    "capitalDE": "Warschau"
   },
   {
     "countryEN": "Saint Pierre and Miquelon",
     "countryDE": "Saint-Pierre und Miquelon",
-    "code": "pm"
+    "code": "pm",
+    "capitalEN": "Saint-Pierre",
+    "capitalDE": "Saint-Pierre"
   },
   {
     "countryEN": "Pitcairn",
     "countryDE": "Pitcairninseln",
-    "code": "pn"
+    "code": "pn",
+    "capitalEN": "Adamstown",
+    "capitalDE": "Adamstown"
   },
   {
     "countryEN": "Puerto Rico",
     "countryDE": "Puerto Rico",
-    "code": "pr"
+    "code": "pr",
+    "capitalEN": "San Juan",
+    "capitalDE": "San Juan"
   },
   {
     "countryEN": "Palestine, State of",
     "countryDE": "Palästina",
-    "code": "ps"
+    "code": "ps",
+    "capitalEN": "Ramallah",
+    "capitalDE": "Ramallah"
   },
   {
     "countryEN": "Portugal",
     "countryDE": "Portugal",
-    "code": "pt"
+    "code": "pt",
+    "capitalEN": "Lisbon",
+    "capitalDE": "Lissabon"
   },
   {
     "countryEN": "Palau",
     "countryDE": "Palau",
-    "code": "pw"
+    "code": "pw",
+    "capitalEN": "Ngerulmud",
+    "capitalDE": "Ngerulmud"
   },
   {
     "countryEN": "Paraguay",
     "countryDE": "Paraguay",
-    "code": "py"
+    "code": "py",
+    "capitalEN": "Asunción",
+    "capitalDE": "Asunción"
   },
   {
     "countryEN": "Qatar",
     "countryDE": "Katar",
-    "code": "qa"
+    "code": "qa",
+    "capitalEN": "Doha",
+    "capitalDE": "Doha"
   },
   {
     "countryEN": "Réunion",
     "countryDE": "Réunion",
-    "code": "re"
+    "code": "re",
+    "capitalEN": "Saint-Denis",
+    "capitalDE": "Saint-Denis"
   },
   {
     "countryEN": "Romania",
     "countryDE": "Rumänien",
-    "code": "ro"
+    "code": "ro",
+    "capitalEN": "Bucharest",
+    "capitalDE": "Bukarest"
   },
   {
     "countryEN": "Serbia",
     "countryDE": "Serbien",
-    "code": "rs"
+    "code": "rs",
+    "capitalEN": "Belgrade",
+    "capitalDE": "Belgrad"
   },
   {
     "countryEN": "Russian Federation",
     "countryDE": "Russland",
-    "code": "ru"
+    "code": "ru",
+    "capitalEN": "Moscow",
+    "capitalDE": "Moskau"
   },
   {
     "countryEN": "Rwanda",
     "countryDE": "Ruanda",
-    "code": "rw"
+    "code": "rw",
+    "capitalEN": "Kigali",
+    "capitalDE": "Kigali"
   },
   {
     "countryEN": "Saudi Arabia",
     "countryDE": "Saudi-Arabien",
-    "code": "sa"
+    "code": "sa",
+    "capitalEN": "Riyadh",
+    "capitalDE": "Riad"
   },
   {
     "countryEN": "Solomon Islands",
     "countryDE": "Salomonen",
-    "code": "sb"
+    "code": "sb",
+    "capitalEN": "Honiara",
+    "capitalDE": "Honiara"
   },
   {
     "countryEN": "Seychelles",
     "countryDE": "Seychellen",
-    "code": "sc"
+    "code": "sc",
+    "capitalEN": "Victoria",
+    "capitalDE": "Victoria"
   },
   {
     "countryEN": "Sudan",
     "countryDE": "Sudan",
-    "code": "sd"
+    "code": "sd",
+    "capitalEN": "Khartoum",
+    "capitalDE": "Khartum"
   },
   {
     "countryEN": "Sweden",
     "countryDE": "Schweden",
-    "code": "se"
+    "code": "se",
+    "capitalEN": "Stockholm",
+    "capitalDE": "Stockholm"
   },
   {
     "countryEN": "Singapore",
     "countryDE": "Singapur",
-    "code": "sg"
+    "code": "sg",
+    "capitalEN": "Singapore",
+    "capitalDE": "Singapur"
   },
   {
     "countryEN": "Saint Helena, Ascension and Tristan da Cunha",
     "countryDE": "St. Helena, Ascension und Tristan da Cunha",
-    "code": "sh"
+    "code": "sh",
+    "capitalEN": "Jamestown",
+    "capitalDE": "Jamestown"
   },
   {
     "countryEN": "Slovenia",
     "countryDE": "Slowenien",
-    "code": "si"
+    "code": "si",
+    "capitalEN": "Ljubljana",
+    "capitalDE": "Ljubljana"
   },
   {
     "countryEN": "Svalbard and Jan Mayen",
     "countryDE": "Spitzbergen und Jan Mayen",
-    "code": "sj"
+    "code": "sj",
+    "capitalEN": "Longyearbyen",
+    "capitalDE": "Longyearbyen"
   },
   {
     "countryEN": "Slovakia",
     "countryDE": "Slowakei",
-    "code": "sk"
+    "code": "sk",
+    "capitalEN": "Bratislava",
+    "capitalDE": "Bratislava"
   },
   {
     "countryEN": "Sierra Leone",
     "countryDE": "Sierra Leone",
-    "code": "sl"
+    "code": "sl",
+    "capitalEN": "Freetown",
+    "capitalDE": "Freetown"
   },
   {
     "countryEN": "San Marino",
     "countryDE": "San Marino",
-    "code": "sm"
+    "code": "sm",
+    "capitalEN": "San Marino",
+    "capitalDE": "San Marino"
   },
   {
     "countryEN": "Senegal",
     "countryDE": "Senegal",
-    "code": "sn"
+    "code": "sn",
+    "capitalEN": "Dakar",
+    "capitalDE": "Dakar"
   },
   {
     "countryEN": "Somalia",
     "countryDE": "Somalia",
-    "code": "so"
+    "code": "so",
+    "capitalEN": "Mogadishu",
+    "capitalDE": "Mogadischu"
   },
   {
     "countryEN": "Suriname",
     "countryDE": "Suriname",
-    "code": "sr"
+    "code": "sr",
+    "capitalEN": "Paramaribo",
+    "capitalDE": "Paramaribo"
   },
   {
     "countryEN": "South Sudan",
     "countryDE": "Südsudan",
-    "code": "ss"
+    "code": "ss",
+    "capitalEN": "Juba",
+    "capitalDE": "Juba"
   },
   {
     "countryEN": "Sao Tome and Principe",
     "countryDE": "São Tomé und Príncipe",
-    "code": "st"
+    "code": "st",
+    "capitalEN": "São Tomé",
+    "capitalDE": "São Tomé"
   },
   {
     "countryEN": "El Salvador",
     "countryDE": "El Salvador",
-    "code": "sv"
+    "code": "sv",
+    "capitalEN": "San Salvador",
+    "capitalDE": "San Salvador"
   },
   {
     "countryEN": "Sint Maarten (Dutch part)",
     "countryDE": "Sint Maarten",
-    "code": "sx"
+    "code": "sx",
+    "capitalEN": "Philipsburg",
+    "capitalDE": "Philipsburg"
   },
   {
     "countryEN": "Syrian Arab Republic",
     "countryDE": "Syrien",
-    "code": "sy"
+    "code": "sy",
+    "capitalEN": "Damascus",
+    "capitalDE": "Damaskus"
   },
   {
     "countryEN": "Swaziland",
     "countryDE": "Eswatini",
-    "code": "sz"
+    "code": "sz",
+    "capitalEN": "Mbabane",
+    "capitalDE": "Mbabane"
   },
   {
     "countryEN": "Turks and Caicos Islands",
     "countryDE": "Turks- und Caicosinseln",
-    "code": "tc"
+    "code": "tc",
+    "capitalEN": "Cockburn Town",
+    "capitalDE": "Cockburn Town"
   },
   {
     "countryEN": "Chad",
     "countryDE": "Tschad",
-    "code": "td"
+    "code": "td",
+    "capitalEN": "N'Djamena",
+    "capitalDE": "N'Djamena"
   },
   {
     "countryEN": "French Southern Territories",
@@ -1077,77 +1493,107 @@
   {
     "countryEN": "Togo",
     "countryDE": "Togo",
-    "code": "tg"
+    "code": "tg",
+    "capitalEN": "Lomé",
+    "capitalDE": "Lomé"
   },
   {
     "countryEN": "Thailand",
     "countryDE": "Thailand",
-    "code": "th"
+    "code": "th",
+    "capitalEN": "Bangkok",
+    "capitalDE": "Bangkok"
   },
   {
     "countryEN": "Tajikistan",
     "countryDE": "Tadschikistan",
-    "code": "tj"
+    "code": "tj",
+    "capitalEN": "Dushanbe",
+    "capitalDE": "Duschanbe"
   },
   {
     "countryEN": "Tokelau",
     "countryDE": "Tokelau",
-    "code": "tk"
+    "code": "tk",
+    "capitalEN": "Nukunonu",
+    "capitalDE": "Nukunonu"
   },
   {
     "countryEN": "Timor-Leste",
     "countryDE": "Osttimor",
-    "code": "tl"
+    "code": "tl",
+    "capitalEN": "Dili",
+    "capitalDE": "Dili"
   },
   {
     "countryEN": "Turkmenistan",
     "countryDE": "Turkmenistan",
-    "code": "tm"
+    "code": "tm",
+    "capitalEN": "Ashgabat",
+    "capitalDE": "Aschgabat"
   },
   {
     "countryEN": "Tunisia",
     "countryDE": "Tunesien",
-    "code": "tn"
+    "code": "tn",
+    "capitalEN": "Tunis",
+    "capitalDE": "Tunis"
   },
   {
     "countryEN": "Tonga",
     "countryDE": "Tonga",
-    "code": "to"
+    "code": "to",
+    "capitalEN": "Nuku'alofa",
+    "capitalDE": "Nukuʻalofa"
   },
   {
     "countryEN": "Turkey",
     "countryDE": "Türkei",
-    "code": "tr"
+    "code": "tr",
+    "capitalEN": "Ankara",
+    "capitalDE": "Ankara"
   },
   {
     "countryEN": "Trinidad and Tobago",
     "countryDE": "Trinidad und Tobago",
-    "code": "tt"
+    "code": "tt",
+    "capitalEN": "Port of Spain",
+    "capitalDE": "Port of Spain"
   },
   {
     "countryEN": "Tuvalu",
     "countryDE": "Tuvalu",
-    "code": "tv"
+    "code": "tv",
+    "capitalEN": "Funafuti",
+    "capitalDE": "Funafuti"
   },
   {
     "countryEN": "Taiwan, Province of China",
     "countryDE": "Taiwan",
-    "code": "tw"
+    "code": "tw",
+    "capitalEN": "Taipei",
+    "capitalDE": "Taipeh"
   },
   {
     "countryEN": "Tanzania, United Republic of",
     "countryDE": "Tansania",
-    "code": "tz"
+    "code": "tz",
+    "capitalEN": "Dodoma",
+    "capitalDE": "Dodoma"
   },
   {
     "countryEN": "Ukraine",
     "countryDE": "Ukraine",
-    "code": "ua"
+    "code": "ua",
+    "capitalEN": "Kyiv",
+    "capitalDE": "Kiew"
   },
   {
     "countryEN": "Uganda",
     "countryDE": "Uganda",
-    "code": "ug"
+    "code": "ug",
+    "capitalEN": "Kampala",
+    "capitalDE": "Kampala"
   },
   {
     "countryEN": "United States Minor Outlying Islands",
@@ -1157,72 +1603,100 @@
   {
     "countryEN": "United States of America",
     "countryDE": "Vereinigte Staaten",
-    "code": "us"
+    "code": "us",
+    "capitalEN": "Washington, D.C.",
+    "capitalDE": "Washington, D.C."
   },
   {
     "countryEN": "Uruguay",
     "countryDE": "Uruguay",
-    "code": "uy"
+    "code": "uy",
+    "capitalEN": "Montevideo",
+    "capitalDE": "Montevideo"
   },
   {
     "countryEN": "Uzbekistan",
     "countryDE": "Usbekistan",
-    "code": "uz"
+    "code": "uz",
+    "capitalEN": "Tashkent",
+    "capitalDE": "Taschkent"
   },
   {
     "countryEN": "Holy See",
     "countryDE": "Vatikanstadt",
-    "code": "va"
+    "code": "va",
+    "capitalEN": "Vatican City",
+    "capitalDE": "Vatikanstadt"
   },
   {
     "countryEN": "Saint Vincent and the Grenadines",
     "countryDE": "St. Vincent und die Grenadinen",
-    "code": "vc"
+    "code": "vc",
+    "capitalEN": "Kingstown",
+    "capitalDE": "Kingstown"
   },
   {
     "countryEN": "Venezuela (Bolivarian Republic of)",
     "countryDE": "Venezuela",
-    "code": "ve"
+    "code": "ve",
+    "capitalEN": "Caracas",
+    "capitalDE": "Caracas"
   },
   {
     "countryEN": "Virgin Islands (British)",
     "countryDE": "Britische Jungferninseln",
-    "code": "vg"
+    "code": "vg",
+    "capitalEN": "Road Town",
+    "capitalDE": "Road Town"
   },
   {
     "countryEN": "Virgin Islands (U.S.)",
     "countryDE": "Amerikanische Jungferninseln",
-    "code": "vi"
+    "code": "vi",
+    "capitalEN": "Charlotte Amalie",
+    "capitalDE": "Charlotte Amalie"
   },
   {
     "countryEN": "Viet Nam",
     "countryDE": "Vietnam",
-    "code": "vn"
+    "code": "vn",
+    "capitalEN": "Hanoi",
+    "capitalDE": "Hanoi"
   },
   {
     "countryEN": "Vanuatu",
     "countryDE": "Vanuatu",
-    "code": "vu"
+    "code": "vu",
+    "capitalEN": "Port Vila",
+    "capitalDE": "Port Vila"
   },
   {
     "countryEN": "Wallis and Futuna",
     "countryDE": "Wallis und Futuna",
-    "code": "wf"
+    "code": "wf",
+    "capitalEN": "Mata-Utu",
+    "capitalDE": "Mata-Utu"
   },
   {
     "countryEN": "Samoa",
     "countryDE": "Samoa",
-    "code": "ws"
+    "code": "ws",
+    "capitalEN": "Apia",
+    "capitalDE": "Apia"
   },
   {
     "countryEN": "Yemen",
     "countryDE": "Jemen",
-    "code": "ye"
+    "code": "ye",
+    "capitalEN": "Sana'a",
+    "capitalDE": "Sanaa"
   },
   {
     "countryEN": "Mayotte",
     "countryDE": "Mayotte",
-    "code": "yt"
+    "code": "yt",
+    "capitalEN": "Mamoudzou",
+    "capitalDE": "Mamoudzou"
   },
   {
     "countryEN": "South Africa",
@@ -1232,11 +1706,15 @@
   {
     "countryEN": "Zambia",
     "countryDE": "Sambia",
-    "code": "zm"
+    "code": "zm",
+    "capitalEN": "Lusaka",
+    "capitalDE": "Lusaka"
   },
   {
     "countryEN": "Zimbabwe",
     "countryDE": "Simbabwe",
-    "code": "zw"
+    "code": "zw",
+    "capitalEN": "Harare",
+    "capitalDE": "Harare"
   }
 ]
