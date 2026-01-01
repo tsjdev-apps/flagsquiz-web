@@ -1,6 +1,6 @@
-# 🏴 Flags Quiz Web
+# 🏴 Quiz Web - Flags & Capitals
 
-A simple, interactive web application to test your knowledge about the flags of the world. Built with HTML, JavaScript, and Bulma CSS framework.
+An interactive web application to test your knowledge about the flags and capitals of the world. Built with HTML, JavaScript, and Bulma CSS framework.
 
 ![Flags Quiz](https://img.shields.io/badge/Status-Active-success)
 ![License](https://img.shields.io/badge/License-MIT-blue)
@@ -13,11 +13,23 @@ A simple, interactive web application to test your knowledge about the flags of 
 
 ### Core Gameplay
 
+#### Flags Quiz
 - **Flag Recognition**: Identify countries by their flags
 - **Multiple Choice**: 4 answer options per question
 - **Timed Challenges**: 10 seconds to answer each question
 - **Score Tracking**: Earn 5 points for each correct answer
 - **Game Over**: One wrong answer or timeout ends the game
+
+#### Capitals Quiz (New!)
+Three exciting game modes to learn world capitals:
+
+1. **Country Name → Capital**: See the country name, guess the capital
+2. **Flag → Capital**: See the flag, guess the capital
+3. **Capital → Country**: See the capital, guess the country
+
+- **Interactive Mode Selection**: Choose your preferred learning style
+- **Same Scoring System**: 5 points per correct answer
+- **Supports 239 Countries**: All countries with defined capitals
 
 ### User Experience
 
@@ -45,6 +57,8 @@ A simple, interactive web application to test your knowledge about the flags of 
 ### Technical Features
 
 - 248 countries with flags from [FlagCDN](https://flagcdn.com)
+- 239 countries with verified capital cities (English & German)
+- Dynamic content filtering for each quiz mode
 - LocalStorage for language preferences
 - Real-time timer countdown
 - Game statistics (score, duration)
@@ -102,11 +116,34 @@ flagsquiz-web/
 
 ## 🎯 How to Play
 
+### Starting the Quiz
+
 1. **Select Language**: Choose between English (EN) or German (DE)
-2. **Start Quiz**: Click the "Start Quiz" button
-3. **Answer Questions**:
+2. **Choose Quiz Type**:
+   - **Flags Quiz**: Test your flag knowledge
+   - **Capitals Quiz**: Test your geography knowledge
+
+### Flags Quiz Gameplay
+
+1. **Start Quiz**: Click the "Start Flags Quiz" button
+2. **Answer Questions**:
    - Look at the flag displayed
    - Select the correct country name from 4 options
+   - You have 10 seconds per question
+3. **Scoring**:
+   - ✅ Correct answer: +5 points, continue to next question
+   - ❌ Wrong answer or timeout: Game Over
+4. **View Results**: See your final score and game duration
+
+### Capitals Quiz Gameplay
+
+1. **Start Quiz**: Click the "Start Capitals Quiz" button
+2. **Select Game Mode**:
+   - 🏙️ **Country Name → Capital**: Read the country name and guess its capital
+   - 🏴 **Flag → Capital**: See the flag and guess the capital
+   - 🗺️ **Capital → Country**: Read the capital and guess the country
+3. **Answer Questions**:
+   - Answer one of the 4 multiple choice options
    - You have 10 seconds per question
 4. **Scoring**:
    - ✅ Correct answer: +5 points, continue to next question
@@ -123,13 +160,20 @@ flagsquiz-web/
 - **[Lottie Player](https://lottiefiles.com/)**: Animated illustrations
 - **[FlagCDN](https://flagcdn.com/)**: Flag images
 
-## 🌍 Country Data
+## 🌍 Country & Capital Data
 
-The quiz includes 248 countries and territories with:
+The quiz includes:
 
+- **248 Countries**: All countries and territories with flags
+- **239 Countries with Capitals**: Countries with verified English and German capital names
+- **9 Countries Excluded**: Countries without defined capitals (e.g., Antarctica, Bolivia, South Africa)
+
+Data structure includes:
 - ISO 3166-1 alpha-2 country codes (lowercase)
 - English country names
 - German country names
+- English capital names (where available)
+- German capital names (where available)
 
 Data source: `assets/data/countries.json`
 
